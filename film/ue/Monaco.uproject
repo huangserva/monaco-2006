@@ -1,0 +1,60 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.9",
+  "Category": "",
+  "Description": "Monaco F1 Stills",
+  "Plugins": [
+    {
+      "Name": "PythonScriptPlugin",
+      "Enabled": true
+    },
+    {
+      "Name": "EditorScriptingUtilities",
+      "Enabled": true
+    },
+    {
+      "Name": "MovieRenderPipeline",
+      "Enabled": true
+    },
+    {
+      "Name": "SequencerScripting",
+      "Enabled": true
+    },
+    {
+      "Name": "Niagara",
+      "Enabled": true
+    },
+    {
+      "Name": "NiagaraFluids",
+      "Enabled": true
+    },
+    {
+      "Name": "NiagaraMRQ",
+      "Enabled": true
+    },
+    {
+      "Name": "ModelContextProtocol",
+      "Enabled": false
+    },
+    {
+      "Name": "RemoteControl",
+      "Enabled": false
+    },
+    {
+      "Name": "RemoteControlWebInterface",
+      "Enabled": false
+    },
+    {
+      "Name": "StudioTelemetry",
+      "Enabled": false
+    },
+    {
+      "Name": "UdpMessaging",
+      "Enabled": false
+    },
+    {
+      "Name": "TcpMessaging",
+      "Enabled": false
+    }
+  ]
+}

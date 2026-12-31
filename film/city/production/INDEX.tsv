@@ -1,0 +1,195 @@
+film 内路径	末次生成脚本	上游与说明	单独重跑	复跑范围
+city/layers/ArcParis2.npz	art2.py	capG.py → PalaceGA；quayJ.py → QuaiJ, MarinaJ；crowdE.py、placenames.py	按上游顺序	全部数组一致
+city/layers/ArcadeK.npz	dockK.py	inputs/trees.json	基础准备后可单跑	全部数组一致
+city/layers/AzurRose.npz	escalier.py	bankBase.py → CapClean；city.py → buildings.json；基底四步用 track_city.py，后续恢复 track.py（见 README）	按上游顺序	全部数组一致
+city/layers/BankFront.npz	safeFront.py	portFinal.py、link.py、stands.json、inputs/GPPD11H/12H.json	基础准备后可单跑	全部数组一致
+city/layers/BankSafe.npz	safetyQuay.py	portB2.py → QuayB2；portFinal.py、link.py、stands.json、inputs/GPPD12W/13W.json	按上游顺序	全部数组一致
+city/layers/BelvedereU.npz	supportRiv3.py U	geo.py	基础准备后可单跑	全部数组一致
+city/layers/Boats2.npz	art2.py	capG.py → PalaceGA；quayJ.py → QuaiJ, MarinaJ；crowdE.py、placenames.py	按上游顺序	全部数组一致
+city/layers/Canari.npz	canari.py	botanic.py、place.py	基础准备后可单跑	全部数组一致
+city/layers/CanariBord.npz	garde.py	proj13.py、rayRiv.py、canari.py → Canari；zebra2.py → RoadE2C	按上游顺序	全部数组一致
+city/layers/CapJ.npz	escalier.py	bankBase.py → CapClean；city.py → buildings.json	按上游顺序	随包 241,092 面，复跑 241,082 面。约 140 个小面和部分墙色不同，原因未确定
+city/layers/Coiffure11.npz	summerHair.py	safeRed.py、dressRows.py、fillRows.py → SafeRed/Summer11/FullP13/Summer13；inputs/counts11.csv、counts13.csv	按上游顺序	全部数组一致
+city/layers/Coiffure13.npz	summerHair.py	safeRed.py、dressRows.py、fillRows.py → SafeRed/Summer11/FullP13/Summer13；inputs/counts11.csv、counts13.csv	按上游顺序	全部数组一致
+city/layers/ContinuityPac.npz	bore.py	facelift.py 片段、buildings.json、tunnelG.py → SortieG	按上游顺序	全部数组一致
+city/layers/CornicheH.npz	jettyH.py	tribuneG.py → BordureG；portD.py、quayG.py、terracesD.py、scrimG.py、portFinal.py、inputs/quay_trees.json；基底四步用 track_city.py，后续恢复 track.py（见 README）	按上游顺序	全部数组一致
+city/layers/CornichePins.npz	tribuneR.py	jettyH.py → CornicheH；portFinal.py；基底四步用 track_city.py，后续恢复 track.py（见 README）	按上游顺序	全部数组一致
+city/layers/DockSafe.npz	safetyQuay.py	portB2.py → QuayB2；portFinal.py、link.py、stands.json、inputs/GPPD12W/13W.json；基底四步用 track_city.py，后续恢复 track.py（见 README）	按上游顺序	全部数组一致
+city/layers/Fanion2.npz	art2.py	capG.py → PalaceGA；quayJ.py → QuaiJ, MarinaJ；crowdE.py、placenames.py	按上游顺序	全部数组一致
+city/layers/FullP12.npz	fillRows.py 12	portFinal.py、sprint.py、stands.json、inputs/GPPD120.json	基础准备后可单跑	全部数组一致
+city/layers/FullP13.npz	fillRows.py 13	portFinal.py、sprint.py、stands.json、inputs/GPPD130.json	基础准备后可单跑	全部数组一致
+city/layers/FullT11.npz	fillRows.py 11	portFinal.py、sprint.py、stands.json、inputs/GPPD110.json	基础准备后可单跑	全部数组一致
+city/layers/FullT12.npz	fillRows.py 12	portFinal.py、sprint.py、stands.json、inputs/GPPD120.json	基础准备后可单跑	全部数组一致
+city/layers/FullT13.npz	fillRows.py 13	portFinal.py、sprint.py、stands.json、inputs/GPPD130.json	基础准备后可单跑	全部数组一致
+city/layers/GalerieBase.npz	bankBase.py	前两层直接写出；后段需要 facelift.py → HorizonLink 和 buildings.json	按上游顺序	全部数组一致
+city/layers/GaleriesRose.npz	rearStone.py	city.py → buildings.json；基底四步用 track_city.py，后续恢复 track.py（见 README）	按上游顺序	全部数组一致
+city/layers/GalleryPac.npz	regatta.py	quayLink.py 片段	基础准备后可单跑	全部数组一致
+city/layers/GalvaG.npz	turnG.py	commonG.py	基础准备后可单跑	全部数组一致
+city/layers/GravelBedJ.npz	refineH.py → bedJ.py	planterH.py、TarmacEGH 三图；bedJ.py 为制作时生成的片段	按上游顺序	全部数组一致
+city/layers/HillsideB2.npz	portB2.py	breakwater.py → Harbour3；terracesD.py → SierraD, DistantD, CascadeD；基底四步用 track_city.py，后续恢复 track.py（见 README）	按上游顺序	全部数组一致
+city/layers/HotelEnd.npz	bankBase.py	前两层直接写出；后段需要 facelift.py → HorizonLink 和 buildings.json	按上游顺序	全部数组一致
+city/layers/JardinBord.npz	garde.py	proj13.py、rayRiv.py、canari.py → Canari；zebra2.py → RoadE2C	按上游顺序	全部数组一致
+city/layers/JardinOmbre.npz	shadeSlope.py	planted.py → SoilLink；villaFinish.py → JardinEte、genets.json；bedJ.py	按上游顺序	全部数组一致
+city/layers/LintelCove.npz	coveFix.py	facelift.py、bedJ.py 片段、buildings.json、RoadEGT 与 UV	按上游顺序	全部数组一致
+city/layers/LintelV.npz	streetV.py	icons.py 片段、placenames.py、commonG.py	基础准备后可单跑	全部数组一致
+city/layers/LipGG.npz	polishH.py	hotelG.py → GrandGA、commonG.py → LipG	按上游顺序	全部数组一致
+city/layers/LowMyrtleJ.npz	refineH.py → bedJ.py	planterH.py、TarmacEGH 三图；bedJ.py 为制作时生成的片段	按上游顺序	全部数组一致
+city/layers/MountainB2.npz	portB2.py	breakwater.py → Harbour3；terracesD.py → SierraD, DistantD, CascadeD；基底四步用 track_city.py，后续恢复 track.py（见 README）	按上游顺序	全部数组一致
+city/layers/Palace2.npz	art2.py	capG.py → PalaceGA；quayJ.py → QuaiJ, MarinaJ；crowdE.py、placenames.py	按上游顺序	全部数组一致
+city/layers/PalmK.npz	place.py	botanic.py、placenames.py	基础准备后可单跑	全部数组一致
+city/layers/ParterreK.npz	finalHbed.py	bedJ.py 片段，FLAG_SECONDS 默认 0	基础准备后可单跑	全部数组一致
+city/layers/PavillonK.npz	finalHbed.py	bedJ.py 片段，FLAG_SECONDS 默认 0	基础准备后可单跑	全部数组一致
+city/layers/Plane1.npz	trees/orchard.py → trees/extract.py	veins.py → plane.py → finish.py → extend.py → wood.py → graft.py → graft2.py（仅第一株）；四张扫描图与 PlaneGrove.blend，见树木步骤	按上游顺序	未纳入逐层对比
+city/layers/Plane2.npz	trees/orchard.py → trees/extract.py	veins.py → plane.py → finish.py → extend.py → wood.py → graft.py → graft2.py（仅第一株）；四张扫描图与 PlaneGrove.blend，见树木步骤	按上游顺序	未纳入逐层对比
+city/layers/Plane3.npz	trees/orchard.py → trees/extract.py	veins.py → plane.py → finish.py → extend.py → wood.py → graft.py → graft2.py（仅第一株）；四张扫描图与 PlaneGrove.blend，见树木步骤	按上游顺序	未纳入逐层对比
+city/layers/Plane4.npz	trees/orchard.py → trees/extract.py	veins.py → plane.py → finish.py → extend.py → wood.py → graft.py → graft2.py（仅第一株）；四张扫描图与 PlaneGrove.blend，见树木步骤	按上游顺序	未纳入逐层对比
+city/layers/PrintGC.npz	casinoG.py	dialE.py、hotelC.py → Palace；printF.py → PromF	按上游顺序	全部数组一致
+city/layers/PrintGH.npz	commonG.py	geo.py	基础准备后可单跑	全部数组一致
+city/layers/PrintGN.npz	tailN.py	moreM.py 以 streetV.py 为模板生成；icons.py 片段、placenames.py	基础准备后可单跑	全部数组一致
+city/layers/PrintGV.npz	streetV.py	icons.py 片段、placenames.py、commonG.py	基础准备后可单跑	全部数组一致
+city/layers/PromG.npz	casinoG.py	dialE.py、hotelC.py → Palace；printF.py → PromF	按上游顺序	全部数组一致
+city/layers/PromQuiet.npz	neutralWing.py	casinoG.py → PromG；facelift.py、icons.py 片段	按上游顺序	全部数组一致
+city/layers/QuietPac.npz	bore.py	facelift.py 片段、buildings.json、tunnelG.py → SortieG	按上游顺序	全部数组一致
+city/layers/RailsBord.npz	garde.py	proj13.py、rayRiv.py、canari.py → Canari；zebra2.py → RoadE2C	按上游顺序	全部数组一致
+city/layers/ReculZincAngle.npz	zincCorner.py	zinguerie.py → ZincAngle, ZincFin；proj13.py	按上游顺序	全部数组一致
+city/layers/ReculZincFin.npz	zincCorner.py	zinguerie.py → ZincAngle, ZincFin；proj13.py	按上游顺序	全部数组一致
+city/layers/RetraitPalace.npz	lastFix.py	proj13.py、canari.py → Canari、art2.py → Palace2、shore.py → RivageM	按上游顺序	全部数组一致
+city/layers/RivageM.npz	shore.py（按差分恢复）	suiteL.py → RivageL；inputs/shore_adjustment.npz。末次编辑脚本未找到，保留原序 7240 个顶点的位置；fairE2.py、hotelG.py 同时过滤 Banner 与 panel 前缀	按上游顺序	全部数组一致
+city/layers/RivageSol.npz	lastFix.py	proj13.py、canari.py → Canari、art2.py → Palace2、shore.py → RivageM；fairE2.py、hotelG.py 同时过滤 Banner 与 panel 前缀	按上游顺序	全部数组一致
+city/layers/RoadE2C.npz	zebra2.py	commonG.rmesh C → RoadEGC、UV	按上游顺序	全部数组一致
+city/layers/RoadE2P.npz	breakwater.py	art2.py → Harbour2；commonG.rmesh P → RoadEGP、UV	按上游顺序	几何一致，UV 沿赛道方向偏移约 0.42
+city/layers/RoadEApron.npz	stoneApron.py	RoadEGH 与 UV；escalier.py → orangerie.json	按上游顺序	全部数组一致
+city/layers/RoadEGH.npz	"commonG.py / rmesh(""H"")"	pavementE.py → rubberF.py → RoadEF2H、UV；TrackSlope 复制为 TrackHB	按上游顺序	全部数组一致
+city/layers/RoadEGT.npz	"commonG.py / rmesh(""T"")"	pavementE.py → rubberF.py → RoadEF2T、UV；tubeE.py → TubeRoad	按上游顺序	全部数组一致
+city/layers/RoseC.npz	finalbed.py	place.py 片段、botanic.py	基础准备后可单跑	全部数组一致
+city/layers/RosetteCove.npz	coveFix.py	facelift.py、bedJ.py 片段、buildings.json、RoadEGT 与 UV；用 globals() 执行 bedJ.py 的植株片段	按上游顺序	全部数组一致
+city/layers/RosetteJ.npz	refineH.py → bedJ.py	planterH.py、TarmacEGH 三图；bedJ.py 为制作时生成的片段	按上游顺序	全部数组一致
+city/layers/RosetteLink.npz	planted.py	bedJ.py 片段	基础准备后可单跑	全部数组一致
+city/layers/RosetteMid.npz	fixBeds.py	facelift.py、planted.py、bedJ.py 片段	基础准备后可单跑	全部数组一致
+city/layers/RosetteShade.npz	shadeSlope.py	planted.py → SoilLink；villaFinish.py → JardinEte、genets.json；bedJ.py	按上游顺序	全部数组一致
+city/layers/RosetteV.npz	rev2assets.py	bedJ.py、commonG.py、portFinal.py 片段	基础准备后可单跑	全部数组一致
+city/layers/RosetteVista.npz	villaFinish.py	bankGarden.py → MuretGarden；planted.py → SoilLink；escalier.py → orangerie.json；bedJ.py	按上游顺序	全部数组一致
+city/layers/RosetteY.npz	fillY.py	bedJ.py 片段	基础准备后可单跑	全部数组一致
+city/layers/SafeRed.npz	safeRed.py	fillRows.py 11 → FullP11；redEdge.py、sprint.py、inputs/GPPD11W.json	按上游顺序	全部数组一致
+city/layers/SalleGG1714.npz	capG.py	casinoG.py → SalleG1714, PalaceG	按上游顺序	全部数组一致
+city/layers/ServicePac.npz	regatta.py	quayLink.py 片段	基础准备后可单跑	全部数组一致
+city/layers/Shrub.npz	trees/shrubs.py → trees/finish_shrubs.py → trees/extract.py	A1–4.blend、show.py、row.py、hedge.py、stats.py → groups.blend → Shrubs.blend	按上游顺序	未纳入逐层对比
+city/layers/SlateWing.npz	neutralWing.py	casinoG.py → PromG；facelift.py、icons.py 片段	按上游顺序	全部数组一致
+city/layers/SoilLink.npz	planted.py	bedJ.py 片段	基础准备后可单跑	全部数组一致
+city/layers/SortieCove.npz	coastFix.py	tunnelG.py → SortieG	按上游顺序	全部数组一致
+city/layers/SortieG.npz	tunnelG.py	tubeE.py → tunnelE2.py → LouisPort	按上游顺序	全部数组一致
+city/layers/SousLisse.npz	lastFix.py	proj13.py、canari.py → Canari、art2.py → Palace2、shore.py → RivageM；fairE2.py、hotelG.py 同时过滤 Banner 与 panel 前缀	按上游顺序	全部数组一致
+city/layers/StandClipped.npz	trimStand.py	tribuneR.py → RakeFinal；独立生成 RakeFinal 不需要 CornicheH	按上游顺序	全部数组一致
+city/layers/Summer11.npz	dressRows.py 11	fillRows.py、portFinal.py、stands.json、inputs/GPPD110.json	基础准备后可单跑	全部数组一致
+city/layers/Summer13.npz	dressRows.py 13	fillRows.py、portFinal.py、stands.json、inputs/GPPD130.json	基础准备后可单跑	全部数组一致
+city/layers/Terrasse.npz	stoneApron.py	RoadEGH 与 UV；escalier.py → orangerie.json	按上游顺序	全部数组一致
+city/layers/TrottoirG.npz	walkG.py	commonG.py	基础准备后可单跑	全部数组一致
+city/layers/Turf.npz	finalbed.py	place.py 片段、botanic.py	基础准备后可单跑	全部数组一致
+city/layers/VirageLipV.npz	rev2assets.py	bedJ.py、commonG.py、portFinal.py 片段	基础准备后可单跑	全部数组一致
+city/layers/VoilesK.npz	finalHbed.py	bedJ.py 片段，FLAG_SECONDS 默认 0	基础准备后可单跑	全部数组一致
+city/layers/WallFast.npz	fastWall.py	icons.py 片段、placenames.py	基础准备后可单跑	全部数组一致
+city/layers/ZincLointain.npz	lointain.py	tailN.py → RimN	按上游顺序	全部数组一致
+city/layers/ZincRue.npz	zinguerie.py	streetV.py → DescentV；tailN.py → EndRoadN；facelift.py → RetourLink	按上游顺序	全部数组一致
+city/tex/ApronFBase.png	apronF.py	stone.py → Suite 三图；lastH.py → HotelBlock	按上游顺序	逐像素一致
+city/tex/ApronFMask.png	apronF.py	stone.py → Suite 三图；lastH.py → HotelBlock	按上游顺序	逐像素一致
+city/tex/ApronFNorm.png	apronF.py	stone.py → Suite 三图；lastH.py → HotelBlock	按上游顺序	逐像素一致
+city/tex/ChalkBase.png	stone.py	pbr.scan，yellow_plaster 与 white_plaster_02，加污渍	基础准备后可单跑	逐像素一致
+city/tex/ChalkGBase.png	commonG.py / paint()	stone.py → Suite 三图	按上游顺序	逐像素一致
+city/tex/ChalkGMask.png	commonG.py / paint()	stone.py → Suite 三图	按上游顺序	逐像素一致
+city/tex/ChalkGNorm.png	commonG.py / paint()	stone.py → Suite 三图	按上游顺序	逐像素一致
+city/tex/ChalkMask.png	stone.py	pbr.scan，yellow_plaster 与 white_plaster_02，加污渍	基础准备后可单跑	逐像素一致
+city/tex/ChalkNorm.png	stone.py	pbr.scan，yellow_plaster 与 white_plaster_02，加污渍	基础准备后可单跑	逐像素一致
+city/tex/CimentDBase.png	tubeD.py	pbr.scan，white_plaster_02	基础准备后可单跑	逐像素一致
+city/tex/CimentDMask.png	tubeD.py	pbr.scan，white_plaster_02	基础准备后可单跑	逐像素一致
+city/tex/CimentDNorm.png	tubeD.py	pbr.scan，white_plaster_02	基础准备后可单跑	逐像素一致
+city/tex/CinderHBase.png	refineH.py	maskG.py H → TarmacEGH 三图	按上游顺序	逐像素一致
+city/tex/CinderHMask.png	refineH.py	maskG.py H → TarmacEGH 三图	按上游顺序	逐像素一致
+city/tex/CinderHNorm.png	refineH.py	maskG.py H → TarmacEGH 三图	按上游顺序	逐像素一致
+city/tex/HoneyBase.png	stone.py	pbr.scan，yellow_plaster 与 white_plaster_02，加污渍	基础准备后可单跑	逐像素一致
+city/tex/HoneyMask.png	stone.py	pbr.scan，yellow_plaster 与 white_plaster_02，加污渍	基础准备后可单跑	逐像素一致
+city/tex/HoneyNorm.png	stone.py	pbr.scan，yellow_plaster 与 white_plaster_02，加污渍	基础准备后可单跑	逐像素一致
+city/tex/InoxBase.png	signC.py	pbr.scan，metal_plate_02	基础准备后可单跑	逐像素一致
+city/tex/InoxMask.png	signC.py	pbr.scan，metal_plate_02	基础准备后可单跑	逐像素一致
+city/tex/InoxNorm.png	signC.py	pbr.scan，metal_plate_02	基础准备后可单跑	逐像素一致
+city/tex/LawnBase.png	lawn.py	pbr.scan，leafy_grass	基础准备后可单跑	逐像素一致
+city/tex/LawnMask.png	lawn.py	pbr.scan，leafy_grass	基础准备后可单跑	逐像素一致
+city/tex/LawnNorm.png	lawn.py	pbr.scan，leafy_grass	基础准备后可单跑	逐像素一致
+city/tex/LineDMask.png	maskD.py	pbr.py → Tarmac 三图，asphalt_track	按上游顺序	逐像素一致
+city/tex/Macadam.png	texture.py	程序噪声与笔划	基础准备后可单跑	逐像素一致
+city/tex/OxideGBase.png	commonG.py / paint()	stone.py → Suite 三图	按上游顺序	逐像素一致
+city/tex/OxideGMask.png	commonG.py / paint()	stone.py → Suite 三图	按上游顺序	逐像素一致
+city/tex/OxideGNorm.png	commonG.py / paint()	stone.py → Suite 三图	按上游顺序	逐像素一致
+city/tex/PaveDBase.png	maskD.py	pbr.py → Tarmac 三图，asphalt_track	按上游顺序	逐像素一致
+city/tex/PaveDMask.png	maskD.py	pbr.py → Tarmac 三图，asphalt_track	按上游顺序	逐像素一致
+city/tex/PaveDNorm.png	maskD.py	pbr.py → Tarmac 三图，asphalt_track	按上游顺序	逐像素一致
+city/tex/Pavement.png	texture.py	程序噪声与笔划	基础准备后可单跑	逐像素一致
+city/tex/RivieraBase.png	fairD.py	前段 pbr.scan，white_plaster_02；后段需要 buildings.json、hairpinC.py	按上游顺序	逐像素一致
+city/tex/RivieraMask.png	fairD.py	前段 pbr.scan，white_plaster_02；后段需要 buildings.json、hairpinC.py	按上游顺序	逐像素一致
+city/tex/RivieraNorm.png	fairD.py	前段 pbr.scan，white_plaster_02；后段需要 buildings.json、hairpinC.py	按上游顺序	逐像素一致
+city/tex/RoofBase.png	roof.py（复原调用）	pbr.scan，roof_slates_02。原调用未找到，反推参数后 Base/Mask/Norm 与终版逐像素一致	基础准备后可单跑	逐像素一致
+city/tex/RoofMask.png	roof.py（复原调用）	pbr.scan，roof_slates_02。原调用未找到，反推参数后 Base/Mask/Norm 与终版逐像素一致	基础准备后可单跑	逐像素一致
+city/tex/RoofNorm.png	roof.py（复原调用）	pbr.scan，roof_slates_02。原调用未找到，反推参数后 Base/Mask/Norm 与终版逐像素一致	基础准备后可单跑	逐像素一致
+city/tex/Skin_BoardGreen.png	../boards.py	Pillow、DejaVu Sans Bold、地名牌配色	基础准备后可单跑	未纳入逐层对比
+city/tex/Skin_BoardRed.png	../boards.py	Pillow、DejaVu Sans Bold、地名牌配色	基础准备后可单跑	未纳入逐层对比
+city/tex/Skin_EcheH0.png	planterH.py	程序生成多肉叶片，前段需要 HotelGG	按上游顺序	逐像素一致
+city/tex/Skin_EcheH1.png	planterH.py	程序生成多肉叶片，前段需要 HotelGG	按上游顺序	逐像素一致
+city/tex/Skin_EcheH2.png	planterH.py	程序生成多肉叶片，前段需要 HotelGG	按上游顺序	逐像素一致
+city/tex/Skin_EcheH3.png	planterH.py	程序生成多肉叶片，前段需要 HotelGG	按上游顺序	逐像素一致
+city/tex/Skin_EcheH4.png	planterH.py	程序生成多肉叶片，前段需要 HotelGG	按上游顺序	逐像素一致
+city/tex/Skin_cement.png	patina.py	inputs/palette.json、程序噪声	基础准备后可单跑	逐像素一致
+city/tex/Skin_forest.png	patina.py	inputs/palette.json、程序噪声	基础准备后可单跑	逐像素一致
+city/tex/Skin_glaze.png	patina.py	inputs/palette.json、程序噪声	基础准备后可单跑	逐像素一致
+city/tex/Skin_grass.png	patina.py	inputs/palette.json、程序噪声	基础准备后可单跑	逐像素一致
+city/tex/Skin_patina.png	patina.py	inputs/palette.json、程序噪声	基础准备后可单跑	逐像素一致
+city/tex/Skin_paving.png	patina.py	inputs/palette.json、程序噪声	基础准备后可单跑	逐像素一致
+city/tex/Skin_plaster.png	patina.py	inputs/palette.json、程序噪声	基础准备后可单跑	逐像素一致
+city/tex/Skin_red.png	patina.py	inputs/palette.json、程序噪声	基础准备后可单跑	逐像素一致
+city/tex/Skin_silver.png	patina.py	inputs/palette.json、程序噪声	基础准备后可单跑	逐像素一致
+city/tex/Skin_straw.png	patina.py	inputs/palette.json、程序噪声	基础准备后可单跑	逐像素一致
+city/tex/Skin_teak.png	patina.py	inputs/palette.json、程序噪声	基础准备后可单跑	逐像素一致
+city/tex/Skin_worn.png	patina.py	inputs/palette.json、程序噪声	基础准备后可单跑	逐像素一致
+city/tex/Skin_zinc.png	patina.py	inputs/palette.json、程序噪声	基础准备后可单跑	逐像素一致
+city/tex/SoilHBase.png	planterH.py	farm_soil、polishH.py → HotelGG	按上游顺序	逐像素一致
+city/tex/SoilHMask.png	planterH.py	farm_soil、polishH.py → HotelGG	按上游顺序	逐像素一致
+city/tex/SoilHNorm.png	planterH.py	farm_soil、polishH.py → HotelGG	按上游顺序	逐像素一致
+city/tex/SuiteBase.png	stone.py	pbr.scan，yellow_plaster 与 white_plaster_02，加污渍	基础准备后可单跑	逐像素一致
+city/tex/SuiteMask.png	stone.py	pbr.scan，yellow_plaster 与 white_plaster_02，加污渍	基础准备后可单跑	逐像素一致
+city/tex/SuiteNorm.png	stone.py	pbr.scan，yellow_plaster 与 white_plaster_02，加污渍	基础准备后可单跑	逐像素一致
+city/tex/T_Rivage.hdr	../rivage.py	NumPy 天空，输出到当前目录	基础准备后可单跑	未纳入逐层对比
+city/tex/TarmacDBase.png	maskD.py	pbr.py → Tarmac 三图，asphalt_track	按上游顺序	逐像素一致
+city/tex/TarmacDMask.png	maskD.py	pbr.py → Tarmac 三图，asphalt_track	按上游顺序	逐像素一致
+city/tex/TarmacDNorm.png	maskD.py	pbr.py → Tarmac 三图，asphalt_track	按上游顺序	逐像素一致
+city/tex/TarmacEGCBase.png	maskG.py C	pavementE.py → rubberF.py → TarmacEF2C 四图，asphalt_track	按上游顺序	逐像素一致
+city/tex/TarmacEGCLineMask.png	maskG.py C	pavementE.py → rubberF.py → TarmacEF2C 四图，asphalt_track	按上游顺序	逐像素一致
+city/tex/TarmacEGCMask.png	maskG.py C	pavementE.py → rubberF.py → TarmacEF2C 四图，asphalt_track	按上游顺序	逐像素一致
+city/tex/TarmacEGCNorm.png	maskG.py C	pavementE.py → rubberF.py → TarmacEF2C 四图，asphalt_track	按上游顺序	逐像素一致
+city/tex/TarmacEGHBase.png	maskG.py H	pavementE.py → rubberF.py → TarmacEF2H 四图，asphalt_track	按上游顺序	逐像素一致
+city/tex/TarmacEGHLineMask.png	maskG.py H	pavementE.py → rubberF.py → TarmacEF2H 四图，asphalt_track	按上游顺序	逐像素一致
+city/tex/TarmacEGHMask.png	maskG.py H	pavementE.py → rubberF.py → TarmacEF2H 四图，asphalt_track	按上游顺序	逐像素一致
+city/tex/TarmacEGHNorm.png	maskG.py H	pavementE.py → rubberF.py → TarmacEF2H 四图，asphalt_track	按上游顺序	逐像素一致
+city/tex/TarmacEGPBase.png	maskG.py P	pavementE.py → rubberF.py → TarmacEF2P 四图，asphalt_track	按上游顺序	逐像素一致
+city/tex/TarmacEGPLineMask.png	maskG.py P	pavementE.py → rubberF.py → TarmacEF2P 四图，asphalt_track	按上游顺序	逐像素一致
+city/tex/TarmacEGPMask.png	maskG.py P	pavementE.py → rubberF.py → TarmacEF2P 四图，asphalt_track	按上游顺序	逐像素一致
+city/tex/TarmacEGPNorm.png	maskG.py P	pavementE.py → rubberF.py → TarmacEF2P 四图，asphalt_track	按上游顺序	逐像素一致
+city/tex/TarmacEGTBase.png	maskG.py T	pavementE.py → rubberF.py → TarmacEF2T 四图，asphalt_track	按上游顺序	逐像素一致
+city/tex/TarmacEGTLineMask.png	maskG.py T	pavementE.py → rubberF.py → TarmacEF2T 四图，asphalt_track	按上游顺序	逐像素一致
+city/tex/TarmacEGTMask.png	maskG.py T	pavementE.py → rubberF.py → TarmacEF2T 四图，asphalt_track	按上游顺序	逐像素一致
+city/tex/TarmacEGTNorm.png	maskG.py T	pavementE.py → rubberF.py → TarmacEF2T 四图，asphalt_track	按上游顺序	逐像素一致
+city/tex/TuileHBase.png	jettyH.py	桶瓦段用种子 917 生成；前段需要港区数据	按上游顺序	逐像素一致
+city/tex/TuileHMask.png	jettyH.py	桶瓦段用种子 917 生成；前段需要港区数据	按上游顺序	逐像素一致
+city/tex/TuileHNorm.png	jettyH.py	桶瓦段用种子 917 生成；前段需要港区数据	按上游顺序	逐像素一致
+city/tex/Water.png	texture.py	程序噪声与笔划	基础准备后可单跑	逐像素一致
+city/trees/GrowthB.png	trees/wood.py	程序树皮，输出 FBX/GrowthB.png	基础准备后可单跑	逐像素一致
+city/trees/PlaneMottle.jpg	原始扫描，无生成脚本	Japanese Sycamore / Poly Haven CC0	直接使用	见来源表
+city/trees/Rind.jpg	原始扫描，无生成脚本	Bark Platanus / Poly Haven CC0	直接使用	见来源表
+city/trees/Vein.png	trees/veins.py	程序叶脉，输出 lamina.png	基础准备后可单跑	逐像素一致
+city/trees/bark_platanus_Displacement_2k.jpg	原始扫描，无生成脚本	Bark Platanus / Poly Haven CC0	直接使用	见来源表
+city/trees/japanese_sycamore_Displacement_4k.jpg	原始扫描，无生成脚本	Japanese Sycamore / Poly Haven CC0	直接使用	见来源表
+odbl/District0.npz	worldB.py	独立副本用 track_city.py 作 track.py，仅跑 track → circuit → city → worldB；city.py → Earth、buildings.json；PBF、DEM	按上游顺序	全部数组一致
+odbl/District1.npz	worldB.py	独立副本用 track_city.py 作 track.py，仅跑 track → circuit → city → worldB；city.py → Earth、buildings.json；PBF、DEM	按上游顺序	全部数组一致
+odbl/District2.npz	worldB.py	独立副本用 track_city.py 作 track.py，仅跑 track → circuit → city → worldB；city.py → Earth、buildings.json；PBF、DEM	按上游顺序	全部数组一致
+odbl/RoadEGCLOD.npz	readback.py → getlod.py	commonG.rmesh C → RoadEGC；../export.py → UE5 静态网格 → LOD0 FBX；ground.py。需要 UE5 和 Blender	按上游顺序	未纳入逐层对比
+odbl/RoadEGHLOD.npz	readback.py → getlod.py	commonG.rmesh H → RoadEGH；../export.py → UE5 静态网格 → LOD0 FBX；ground.py。需要 UE5 和 Blender	按上游顺序	未纳入逐层对比
+odbl/RoadEGPLOD.npz	readback.py → getlod.py	commonG.rmesh P → RoadEGP；../export.py → UE5 静态网格 → LOD0 FBX；ground.py。需要 UE5 和 Blender	按上游顺序	未纳入逐层对比
+odbl/RoadEGTLOD.npz	readback.py → getlod.py	commonG.rmesh T → RoadEGT；../export.py → UE5 静态网格 → LOD0 FBX；ground.py。需要 UE5 和 Blender	按上游顺序	未纳入逐层对比
+odbl/TerraB.npz	worldB.py	独立副本用 track_city.py 作 track.py，仅跑 track → circuit → city → worldB；city.py → Earth、buildings.json；PBF、DEM	按上游顺序	全部数组一致

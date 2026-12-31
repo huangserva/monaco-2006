@@ -1,0 +1,578 @@
+file	bytes	sha256	purpose	origin	license
+CONTENTS.md	796	cf3e3dfcb958e3ef7f0d97d0c5a961c72c924c3abc8b129a3c47cb20e93ba223	总览	huangserva	CC BY 4.0
+LICENSE.md	1694	fdbff5d92590ea0cda5fd15b34032c597ba8319c9236d5d9b24d340723278ce9	指南与条款	huangserva	See LICENSE.md
+README.en.md	7108	614da1bdee4964bc761cb0e466c2077e598c306c75dd4c427699fed026021d23	指南与条款	huangserva	See LICENSE.md
+README.md	6811	b8c6244e5bb608e4c3209ce544d49b1abe57fc0b89a1175569f2761ae9376370	指南与条款	huangserva	See LICENSE.md
+RoadShot/DefaultEngine.ini	239	dc7f86549c4be3490256085faabe57ffa0908b308062cc9849eaed4b40e33cdd	工具、依赖与引擎配置	huangserva	MIT
+RoadShot/LoopLab.uproject	346	b48e7a1a434e98282d9a7a03afcd1bfb2ab91e3707728473c96a634aa2c9a258	工具、依赖与引擎配置	huangserva	MIT
+RoadShot/README.md	22646	8349c34065d79d1ebff8e0c68df24e56324e5d9ba2700eafd11bfc96601da80b	指南与条款	huangserva	See LICENSE.md
+RoadShot/SOURCES.md	5062	970d940030a7ae4abfb6628e42ccc7e670abe9e85f0744d20e6e1aa1e4e96055	指南与条款	huangserva	See LICENSE.md
+RoadShot/cars.py	15165	a4c779f27401fae113b6c7930b8e205c50557532e94102cb988810e0025c1ae1	Blender 建模与出图	huangserva	GPL-3.0-or-later
+RoadShot/check.py	3885	41961d4cca8a86d7acd156b45a61d2d593fd35f9b5dd421075f26a4da4373597	工具、依赖与引擎配置	huangserva	MIT
+RoadShot/circuit.py	6019	5ed3308009d99db329a44455bec0cbbb28ebec1b329293779dfb3593214ca82c	工具、依赖与引擎配置	huangserva	MIT
+RoadShot/demo.py	7441	696337e6c8f4db503503584fad11bdac0d8c369d9854757a1546bdc7c62e4dac	工具、依赖与引擎配置	huangserva	MIT
+RoadShot/example.csv	3453	990088368f5a0609f6e49b54187357ccdc000e104324dabd3d9c811516467b9d	构造路线与镜头、测试输入	huangserva	CC BY 4.0
+RoadShot/finish.py	11879	f1ca6bdc6d22e31bfd32dd1c1262f80bd1880a634612817e8a54c4f37edd3736	工具、依赖与引擎配置	huangserva	MIT
+RoadShot/map-requirements.txt	855	24b46cc433b910d58a508fbb3c99f52f77fe2d8d12b5cec939866dc4b112e4cb	工具、依赖与引擎配置	huangserva	MIT
+RoadShot/motion.py	7713	786027d3705dc2e242e5a9f8d120d72161012bfe617fd8c13a9fbf3b2ce138f9	工具、依赖与引擎配置	huangserva	MIT
+RoadShot/place_ue.py	9054	226011695d2cc25b1842984d036db94d35c2cf882483840c19005672781e4444	工具、依赖与引擎配置	huangserva	MIT
+RoadShot/production.py	12381	760ac505fb69bbbbe8e6a9843cf564d78f6ddc1238280ee5070126cd2220014d	工具、依赖与引擎配置	huangserva	MIT
+RoadShot/queue_ue.py	6262	d49a8a33f188cf4a4c525c5eba852cdf3e24b7903edabbe18e45c4cc10339364	工具、依赖与引擎配置	huangserva	MIT
+RoadShot/reference.json	651	1b3da26fdeb8a685f9738ebcc5e93fd331b45455262f8e88a6e0ea0e37a181e0	构造路线与镜头、测试输入	huangserva	CC BY 4.0
+RoadShot/regression.py	4013	71d2d6aeddfbf0ebc5e544ac3809c40865a4a9b7e3dee466185513bfe5a851af	工具、依赖与引擎配置	huangserva	MIT
+RoadShot/render_blender.py	11029	a8c78558def47040cbd6d711e1eb70ed818bb2d17fd309b63460ee5524f14135	Blender 建模与出图	huangserva	GPL-3.0-or-later
+RoadShot/render_ue.py	846	6f5f54c213a19ebc3e8eed4b2136cc0f09ce14c2fc6326de1727460762b4c4f5	工具、依赖与引擎配置	huangserva	MIT
+RoadShot/requirements.txt	364	c75805e8eaa17c41d9d756a0275577c5779d42990f1b9ceda68af7c9cca9aa7f	工具、依赖与引擎配置	huangserva	MIT
+RoadShot/route.csv	5085	f8e081b47817d7c934f4601bd8e3632302cdb115e844b0b7dbb61be88d6e7d59	构造路线与镜头、测试输入	huangserva	CC BY 4.0
+RoadShot/run.sh	8916	6c77ab5d4c0ca7f9610a138c989ae78c935cd0a97a8443bafb91d9ff9e0a9ec0	工具、依赖与引擎配置	huangserva	MIT
+RoadShot/shot.json	1748	154592e4003041d9b7df132874169303cf61d268a52fd92069205bf813aa0f11	构造路线与镜头、测试输入	huangserva	CC BY 4.0
+RoadShot/studio.json	784	8026e242066b138743d7b4824861d6de4f07af94e04e7cc3a506c16b446f660a	构造路线与镜头、测试输入	huangserva	CC BY 4.0
+RoadShot/survey.json	259	ae3422ced2db6ef30553d27d6a79e619c7802892e6e713b493b0f4a369c1f1d7	构造路线与镜头、测试输入	huangserva	CC BY 4.0
+RoadShot/survey.py	6642	0362ecc91eaaeadd1081eb30918a13d6671c5a2fdf01bbfcd0a067c2a427b258	工具、依赖与引擎配置	huangserva	MIT
+RoadShot/test_finish.py	1074	5b0c2a96a30bb4b04351d17b8fad3cb6cb8b75e4b8f142abde1059d193f3dc3a	工具、依赖与引擎配置	huangserva	MIT
+RoadShot/verify.py	2920	56643ff4685ebeba59e239ba31963f0760f9d7264c1af3fc9fc05078c774d5df	工具、依赖与引擎配置	huangserva	MIT
+examples/roadshot.png	436823	632b987cd2259292aea4b94451b7ebf0a14f8f56c4070090b0536f9a5fb6a34c	工具默认图	huangserva	CC BY 4.0
+fetch_assets.py	3779	d6466194c7d9b84d177310f142630a0bc57c50034fad2ec8f32697101fc356b4	下载、验证及安装附件	huangserva	MIT
+film/CONTENTS.md	3887	2b1021f71ab60e0d065e6e9608384c4a987a7d34a393ec1baceda35b6b22c2a1	指南、来源与清单	huangserva	CC BY 4.0
+film/LICENSE.md	2163	bd4ca3749c4a4c193fb33b417e5a9a814279f4a115d0efa100e8c28e9170b9f5	许可文本	各原权利人	Original terms
+film/LICENSES/GPL-3.0-or-later.txt	35149	3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986	许可文本	各原权利人	Original terms
+film/LICENSES/MIT.txt	1062	193beb67ee12c28dbea3b67ac7c3f1d5668bd734bc0d9767da6cc6a93cab470a	许可文本	各原权利人	Original terms
+film/MANIFEST.tsv	89989	118661063226a68949d7070ddf566459ff17869aff16c27972244812b97e3a3c	短片清单	huangserva	CC BY 4.0
+film/README.en.md	7303	b906cf0f655001f71358ccfb105641c7df0f8e6c16907d3b88a94f5339791715	指南、来源与清单	huangserva	CC BY 4.0
+film/README.md	7597	411a4478e95f22e442c55c980dfb61c080a82ea946dd0198ae295f28ec6c4e54	指南、来源与清单	huangserva	CC BY 4.0
+film/REFERENCES.md	6831	1022e8c2cff021f8cf8f7a486f70cdc2f6f81c589969d88947ebd817dbd6e704	指南、来源与清单	huangserva	CC BY 4.0
+film/SOURCES.md	7734	39c2fa86241ee4ed02bfc26d000cc4d8c8da56ccfbc77eb183958d2bba27c93f	指南、来源与清单	huangserva	CC BY 4.0
+film/audio/effects.wav	10368044	559acdbc4002e00a001ac83126f9daed818273ce44fa86d6e4bc0a6477f696ca	定稿效果与五分轨	huangserva + Freesound	CC BY 4.0 + CC0 inputs
+film/audio/mix.py	27727	2ea256982078579f4d0c914ced9470fc4da7ca98915ee49ed414d90177407567	音效、自动化与混音	huangserva	MIT
+film/audio/score.md	5686	46397b6a07ac41c5470ee7453d28842720f4322f533e4085f25c125e9c9997e1	原始生成提示词、剪点与配乐说明	huangserva	CC BY 4.0
+film/audio/sources/128611.mp3	259103	9b11381d683c00953afdd285b92c26c251b87733c9ca447dacc51d61a6a66748	六段现场录音	Freesound #128611	CC0 1.0
+film/audio/sources/150337.mp3	2311814	c0fc3fe3c94ebcce9ae96989f28fab491287df8eb7881177818c2a75364fd6fe	六段现场录音	Freesound #150337	CC0 1.0
+film/audio/sources/150338.mp3	3511315	cca0edd4b564cd515c76f5aa95c0ccb783ab999e9b6f01ee6224584114a50ae8	六段现场录音	Freesound #150338	CC0 1.0
+film/audio/sources/181187.mp3	568773	a153cd6c66dce32013a4ed5a346fa52b45852607a7232464ca6218830140ee36	六段现场录音	Freesound #181187	CC0 1.0
+film/audio/sources/254130.mp3	596256	c047fb734ad8b3f8faf8e4725cf621d3a923b76c0fa57a58bf1905816d3b6cf3	六段现场录音	Freesound #254130	CC0 1.0
+film/audio/sources/348978.mp3	1536528	76fa41e29e514e29ae39427c657aebaa9213b627f19a68c6665dbb60ea396ece	六段现场录音	Freesound #348978	CC0 1.0
+film/audio/stems/01.wav	10368044	4ef9bca5a9fc58ddfd529d781d023a0018d00250b1c635a0f807ff6a10a3470a	定稿效果与五分轨	huangserva + Freesound	CC BY 4.0 + CC0 inputs
+film/audio/stems/02.wav	10368044	7c045e3b99a1bf31ca97c592233993ac46ec6cd72d104f0f40cd056175c351ed	定稿效果与五分轨	huangserva + Freesound	CC BY 4.0 + CC0 inputs
+film/audio/stems/03.wav	10368044	caa31c30dda3e5f1168f9305073db12d8364ce9390c0f6d183c6d1a8b7f960df	定稿效果与五分轨	huangserva + Freesound	CC BY 4.0 + CC0 inputs
+film/audio/stems/04.wav	10368044	068608a452cefbd3dd06887e3dec6f06bf5225751c10cec3742186fac750dcb0	定稿效果与五分轨	huangserva + Freesound	CC BY 4.0 + CC0 inputs
+film/audio/stems/05.wav	10368044	b49e1184f0e748a1b3603b3fdaa1f28618bfb3055f3dff9b612fa4f2986745a5	定稿效果与五分轨	huangserva + Freesound	CC BY 4.0 + CC0 inputs
+film/cars/build.sh	277	87772fc5255873aed6cd952d5fa8b3315cd77cde40f60da73e5ae2e3e910ce61	造车、分件与车棚布光	huangserva	MIT
+film/cars/checks/F.json	8044	93f3215e686dbc5d75fca3207ada886b6c3a231c7f176ab6eb113a3f4ad050a0	网格与调色板元数据	huangserva	CC BY 4.0
+film/cars/checks/R.json	7984	918052279c0b60fd72fea34bed97ee2919e7d08688317016221fe946b14ee160	网格与调色板元数据	huangserva	CC BY 4.0
+film/cars/checks/palette.json	960	8ba58b557b3c66a09943b9d0eca449f89c5d94fb2c4b765761702ca89fcb6643	程序表面源色板	huangserva	CC BY 4.0
+film/cars/models/F05.blend	53515916	069c2dc77fcc61c97c13468c9cd6fd76aa4b763e860b64ed9a940cc55a10e4fc	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/F05_Body.fbx	17034124	76fd0bc6fd8804647bcc933aeeb91a87f10ac8064af1cc56b0070c9a9ea5db89	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/F05_Hub_FL.fbx	251420	1d0cc420065c0bd3c448af043c6034f80bf091447104418053d705738de999e0	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/F05_Hub_FR.fbx	251004	f79dd2976c6cbd88b9f30591f589f4ebc0f327a44b72eb7049a8c99ebd18e3f3	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/F05_Hub_RL.fbx	251244	032ba4675451e75ef07e33141f45af3d62a94f4c0301c5f4190ae58ebd817fa7	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/F05_Hub_RR.fbx	251148	cf1694ca8140ec654f0fabb4d767e046c69167290121a7b8341be2adcd097818	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/F05_Link.fbx	113596	fa04cc42c0c7d8d9c19dc204311347295208a57cc31d00f0f054d3705cd23dff	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/F05_Wheel_FL.fbx	5889756	a6a64a33a5043fe5e99de3f77750f3609fce7ee3c6995396f0e20663fb1a8c22	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/F05_Wheel_FR.fbx	5807788	57cc015878921f89d016c8a583a28e168f2a61d74ba2d304743a72bf3429f028	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/F05_Wheel_RL.fbx	5909996	2d9049eff3d4b9d1dc68b35bd7aa233f3c8fe72b63309fd0471331eb27d68c18	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/F05_Wheel_RR.fbx	5825516	34a90b58b57a5beb2a29208ff97adc134db4dd11daf2f82c00546ee3e24e6f5d	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/Grip2_F05_Body.fbx	426140	bf6f46748397645c7c9c850edbf44d8ef1b6507af89cc65897fccc31153f1cbb	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/Grip2_R01_Body.fbx	429804	3e91323ab6ca2b385bd55ea74740cf30785e0bf548eb5426679e1370dd3666ad	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/Oval_F05_Body.fbx	23544508	4436d2b5a4b8009c4548330377c105c695abedb528d8c9727b8d42c3eafcbbcf	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/R01.blend	53867244	78be8a92b68336d64380311241f604f1561268c90073eb166a1cb314a637b6d6	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/R01_Body.fbx	17810252	54ce2f48e307e2a32fd918ab99cce941c44b5180da56853bfe1029d3ffa791b7	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/R01_Hub_FL.fbx	251436	fe599554da200405355d199f66fc86a2f9055e5683f467c3572340835d40eaf9	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/R01_Hub_FR.fbx	251004	ad95938a0c87066597081a8555145fa8291e78129bdc39d320ad10d695611f16	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/R01_Hub_RL.fbx	251244	c2d11944088d6d5f2b0cb5cfde2d23dfce283dd292c587167c18fcc4c05691df	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/R01_Hub_RR.fbx	251164	510476c989b355fd4ff5c2bec3a6e69abcb4d00dbc69f5a2a89d1dd4a778ff79	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/R01_Link.fbx	113596	1de012fec27b324bdcb3b0200ebc1148cf40e92480f3b12ab26d4dab48bf31b6	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/R01_Wheel_FL.fbx	5738556	ebc21d1e022b2cfc9969299513549b3efc37c4447144b32a59da9d333c13d9cc	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/R01_Wheel_FR.fbx	5658796	b9204c89c1e0dcda5b4ef44dd060d1527f5ad5d4a12d5a808173959bb167f278	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/R01_Wheel_RL.fbx	5758620	f24091d77c308ede6def994384741936c339e0323f52ca3eef8508906047fd46	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/R01_Wheel_RR.fbx	5676380	73ba955ea091568674a04900c9ecac3b42e0aa542698e02aba5a75e3c90ef606	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/Shell2_F05_Body.fbx	16834620	721c80584cd98fe853a38f2179b190e4883624e2d88418105abd0431f77143ce	双车成模及分件	huangserva	CC BY 4.0
+film/cars/models/Shell2_R01_Body.fbx	17610908	7e8eaddaef5e099907672092e6f1069c21c4af239abde0dc9de67c4229810173	双车成模及分件	huangserva	CC BY 4.0
+film/cars/rig/F.json	3076	5b32337d95e3aabf76838e76859a5ae7ad5b2a2c8a14c6d6293d6d014a55b4a0	悬挂与接地采样	huangserva	CC BY 4.0
+film/cars/rig/F05_Wheel_FL.npz	230982	52270ea06871913d0df8fb84a2b771ef54c5caba6b2da657e38f5b0f0120c3f2	悬挂与接地采样	huangserva	CC BY 4.0
+film/cars/rig/F05_Wheel_FR.npz	230970	95d8507bcf4b3869cb6dd1734c0f1190dfabf89c650d6e530c77c65cd90d7aa2	悬挂与接地采样	huangserva	CC BY 4.0
+film/cars/rig/F05_Wheel_RL.npz	231698	d2f3e2d7cdb6331af2fec5a688133973d81a6d8eee73f1d9524f169ec07a8483	悬挂与接地采样	huangserva	CC BY 4.0
+film/cars/rig/F05_Wheel_RR.npz	231810	3f51ff91045f8e875f2bed152c3b0533613e84a401c42699512379a8ac484b9b	悬挂与接地采样	huangserva	CC BY 4.0
+film/cars/rig/R.json	2996	f70b0322fc6fde1d39810a3b43eaca89934cd42f60bcf13fe0de5f4e7a6195b0	悬挂与接地采样	huangserva	CC BY 4.0
+film/cars/rig/R01_Wheel_FL.npz	230982	52270ea06871913d0df8fb84a2b771ef54c5caba6b2da657e38f5b0f0120c3f2	悬挂与接地采样	huangserva	CC BY 4.0
+film/cars/rig/R01_Wheel_FR.npz	230970	95d8507bcf4b3869cb6dd1734c0f1190dfabf89c650d6e530c77c65cd90d7aa2	悬挂与接地采样	huangserva	CC BY 4.0
+film/cars/rig/R01_Wheel_RL.npz	231698	d2f3e2d7cdb6331af2fec5a688133973d81a6d8eee73f1d9524f169ec07a8483	悬挂与接地采样	huangserva	CC BY 4.0
+film/cars/rig/R01_Wheel_RR.npz	231810	3f51ff91045f8e875f2bed152c3b0533613e84a401c42699512379a8ac484b9b	悬挂与接地采样	huangserva	CC BY 4.0
+film/cars/src/aero.py	9908	eadd690f27edfb60bfd9032cee1162894e018c72a2b873957265cfadf4a795f0	造车、分件与车棚布光	huangserva	GPL-3.0-or-later
+film/cars/src/build.py	4148	ad117c9cd634cd32a050408b111f7a0b254cd42aac6810986195df5c06ae11d0	造车、分件与车棚布光	huangserva	GPL-3.0-or-later
+film/cars/src/compound.py	2890	5184fe976e15fe3700bf168061d62723a63d9fa81478409e6cb7fdc8efaa12ab	造车、分件与车棚布光	huangserva	MIT
+film/cars/src/driver.py	10689	0afd6bf7f8807822eaf944a1110059a47d8b1aa31b8c62c276754fa1fa256fa6	造车、分件与车棚布光	huangserva	GPL-3.0-or-later
+film/cars/src/form.py	10150	9b5efc2ff9906400c76429bab658a3902fe7fa4a0dd5bb981b27774c25db0c4d	造车、分件与车棚布光	huangserva	GPL-3.0-or-later
+film/cars/src/mirror.py	2841	5ca6f9936ff7686caead060e51e92c2dd815b3c388e2dbb8307814be1e62e92d	造车、分件与车棚布光	huangserva	GPL-3.0-or-later
+film/cars/src/monocoque.py	9399	172eb6c3d6507a12c0ab567e00e9d1554679cdea18e8b08865fdc3a0cfca9bc8	造车、分件与车棚布光	huangserva	GPL-3.0-or-later
+film/cars/src/pontoons.py	17359	a164f08e6ce91afd2088c2a3ed4f5d08ebe2ad92e9d901c47d5cc3e6a271b3bd	造车、分件与车棚布光	huangserva	GPL-3.0-or-later
+film/cars/src/rolling.py	8414	d42f3dc098842e70a2fcb0b29ebbea691fdcbf4fb3702f26fadacfed893c9b92	造车、分件与车棚布光	huangserva	GPL-3.0-or-later
+film/cars/src/split.py	3017	113ee174146638f420ab0e2e7bad8d0bb80af848f1aae8b11c2d385992993a46	造车、分件与车棚布光	huangserva	GPL-3.0-or-later
+film/cars/src/studio.py	2791	887d4e83d7a649c18b69a95f38baa3fd12858512adf58c45dd89fcbbdd5a8be3	造车、分件与车棚布光	huangserva	GPL-3.0-or-later
+film/cars/src/surfaces.py	3705	e2aaad170c1b863563dce4f291e60d0a5c9acd0cb1017d99d256b0f6f8c86a50	造车、分件与车棚布光	huangserva	MIT
+film/cars/tex/Brushed_N.png	3953988	761040e17d6eb9204c15f88baccd69036c68f26abdea4a433b457b2a78894f0c	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/Channel_C.png	2386414	20117e9129c057f774a0dcb3fb409df8b7af54f6fc18ce32fbae9ab2d82a557e	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/Channel_N.png	3900055	cdccce5527971c34a0145fea087b5afa6aaa582e917048a4cdcacbcc2a1655b9	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/Channel_R.png	3601056	fe32259d1a975b42884cfe9ef5e7ca53b26d7cf56576e7d63f802dc720292901	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/Clear_N.png	10045662	5ed6f3d3958f1fa68b9d03e231b8aace9d65889528aea33c66af2353b875946b	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/Clear_R.png	10685407	023dd45a5365af41c0840e41e2b2ce2aeb672a1435f013ce2bc15a5b6e6a22cf	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/CoolFlank.png	4378752	c0674392c89eff6061561bf0945cc49a07b9e03b2b1ec9818f3891edf4023edd	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/CoolRubber.png	4588982	8bb48b4ebf08b4c743b7e89a223f5f73d7dac11f1f221caf926e0d372107d8eb	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/F_Number.png	36771	787e14dccccdd898d7a1fb3983aea6505552ddb44a607338dbdc02428306f503	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/Flank_C.png	3173877	715c7b2e2ba8c7e1d933e0a5d9a0ddff652f7c1e186a0fcf7361954e73996345	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/Flank_R.png	3600931	cdcc171e30bd123c69eba971565ecbeed81b06829174650d5620879855e26e09	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/Metal_R.png	3817868	99bff7dc06614d347e20f686d5e9077a1ad590ee8877eae696ee0ce13f487012	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/R_Number.png	22714	d91f69c132831c672098d439315df8476a4335285df9c1469dfbdc2cc44e58c7	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/Rubber_C.png	3459913	9edd6f245da5961fc020ca37e90573ba6d30b5290728373f6e55024c4784f2f3	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/Rubber_N.png	7084699	2069e399bfe0d310de0a97f0dd67a71a6e53864d2a87bb77083594048f81a389	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/Rubber_R.png	3600536	16ccb0993a44c3ce53e34718a49256e3a39540c3d8157cf024b2b155dfa98724	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/Skid_C.png	2695611	81047bcbe94304ea60436eb13080053a7754bf19c08c19a4cebe49a6a1cf9527	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/Skid_R.png	3821739	dc9e65b7c05ad66aba718e6ced7b66b7b6fc5df854c7c332b8f1b0af09c9cb10	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/Tread_C.png	3504292	34518d9e55fe9b8bdea3a5340ad9a21e4279bef49267bbeff7fe1f5b727858d4	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/Tread_N.png	8047399	dcf60177205477f690d9bf5956c51432210ad5375fe916a2a964a2111afdce0a	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/Tread_R.png	3627591	fb783e98af391433748bce75533d5d2dd1e01f6d32ef4caeb7848d1e17966f15	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/Twill_C.png	19310440	e955d7bfabec9674ea37ff0651723c20a10c45b104c888fedcfcc4870e2ab82a	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/Twill_N.png	22711991	3c01fc8759b5dfabb5f0cae13d1da9e3c11c13682691a9bf524cc30ef76785c6	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/cars/tex/Twill_R.png	11407160	8cfaf258f501f17951ad22b7a519f33168a25517b077c732996a78f84fe56b94	车身、数字与轮胎图	huangserva	CC BY 4.0
+film/city/barriers.py	1651	c445a9b730b7a70643802f2aec92fc8f802df5c0390b6ebb2a047b5275b96989	路网、地形、城市与 FBX	huangserva	MIT
+film/city/berths.json	4845	a898d537d5e1ef830df9195b7901263621e63dde5500b8d8790e518f10670fcb	泊位与座席	huangserva	CC BY 4.0 + ODbL on geographic records
+film/city/boards.py	841	8c59fdf58a03f3d1072bb7e347007af54a2a6dc0f97c61dc02c76194f6cdaedf	路网、地形、城市与 FBX	huangserva	MIT
+film/city/circuit.py	3301	a456331f022eadb41a66c158a78821975a72a3c465b20846da8a1561e916c922	路网、地形、城市与 FBX	huangserva	MIT
+film/city/city.py	4948	3ec88c8c5599d761812e6f9fb30651e239c18bd2d6a982a9761ad249888080bd	路网、地形、城市与 FBX	huangserva	MIT
+film/city/detail.py	1024	409fd95b37fa6a7b9f955ee35c5a24ea7f506ee8f4e3b8f6d6cd9e891c402f9a	路网、地形、城市与 FBX	huangserva	MIT
+film/city/export.py	3858	0cb3530a0c6cb5ed4f8ead762b2f677cfc2c4aa6bbed981ea07dfb3c7bc17aeb	路网、地形、城市与 FBX	huangserva	GPL-3.0-or-later
+film/city/export.sh	335	9360301f2b618bebd58201c6da28b79088fbaa964a57e60c3722a9f4e5354106	路网、地形、城市与 FBX	huangserva	MIT
+film/city/gardens.py	2850	0390d61fe78974f0081332bcedacfcb323ff2e848060412eb2048d3ed65e693e	路网、地形、城市与 FBX	huangserva	MIT
+film/city/geo.py	4270	28dbd54dfb9f2b644232f4e987877e50c884f90ce8987cafb20dad1cdea6f5f8	路网、地形、城市与 FBX	huangserva	MIT
+film/city/hairpin.py	3513	e4351818334910fd666b8060369250f01409be23272eb9e28def67e550044bd7	路网、地形、城市与 FBX	huangserva	MIT
+film/city/layers/ArcParis2.npz	72402	1ac8e84c4a1c1a46b947bc9b47bde79fcd887314ff16486bbc00ddfb7f7c4fda	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/ArcadeK.npz	7648	760461b476e1c9554bd31b7a7e7c6e14ff15504327faabd87742d888073ce5f8	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/AzurRose.npz	118654	2de200fd4b09bd9b0721adc639513ba107944e64701b1a343b9800b40decfeea	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/BankFront.npz	69448	da756998886bddc75d81630ccb41351cbda11eff0713b5d99cf51da5bd740939	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/BankSafe.npz	80298	b9d94c88467d8a0d1b31cc763c3f312959d233db9d8214bfe969febdadfbfaed	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/BelvedereU.npz	346698	fc67f8cce8117b7fceb6d55f37b28083aea4e7a00a744cba00ee475b51a12d95	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/Boats2.npz	572369	a3beac3d69cf1c64f8d527b070b4e3eb4dff6a01a5a6c688dab91d0d6e61c18a	树木、港口或观众网格	huangserva	CC BY 4.0 + ODbL on geographic records
+film/city/layers/Canari.npz	3038702	16d03d0a69a84ac469c0de31d37ec72f1188b66997e0155c8baa2312f2903ce6	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/CanariBord.npz	3038209	332307c71a9e1f056f9445a2d127bc7f4466b7254d42b47eace392d35239b60a	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/CapJ.npz	4732261	879c033695b5dc1a4baf3ba5774b47e1e5316427c276f0ee672f833a90e0746f	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/Coiffure11.npz	673928	71434c66905ce1d4da8817574323f1519d2054e41350dd841a751890be415991	树木、港口或观众网格	huangserva	CC BY 4.0 + ODbL on geographic records
+film/city/layers/Coiffure13.npz	1728471	50cb5c3ba56dd8063e82aacaafa1ffef7b2bd195dc1ab0f0f442ae2164b7d721	树木、港口或观众网格	huangserva	CC BY 4.0 + ODbL on geographic records
+film/city/layers/ContinuityPac.npz	56239	0523b22d872e1d00435cc8ac9f3af54c2260187cd5d3ada524b79e7236aab196	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/CornicheH.npz	2821201	74262438e1692d9a1cd61fdef6e7f98c4139080ce7b2a5043b1639150c6decb9	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/CornichePins.npz	2709986	6ed8e8d2b253d6be19b286e55a729354266b735b0875f913f00e7c394d6cfbe7	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/DockSafe.npz	2043401	191d87598b1524b54bc1bdd3796f3a7528cba67b21f6eefefebab549e36fd86e	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/Fanion2.npz	1793	fe6f260f36de1f8f617d1f10cd0f53ead1f8f2e082885f883dd933981e077919	树木、港口或观众网格	huangserva	CC BY 4.0 + ODbL on geographic records
+film/city/layers/FullP12.npz	9799119	de8da85ea7b96e7f077f5a151853842b8d9578d283d63bb53d2e7719d56973be	树木、港口或观众网格	huangserva	CC BY 4.0 + ODbL on geographic records
+film/city/layers/FullP13.npz	12768098	f4812b115abaf1e2dc04d10432f0ca1821923f36aa0742029ca5ac5a12a52161	树木、港口或观众网格	huangserva	CC BY 4.0 + ODbL on geographic records
+film/city/layers/FullT11.npz	343006	69b2ba19950ae0494965b6aab4c4d233f063f592aef56f29cf2dc6c0d5e3d5ce	树木、港口或观众网格	huangserva	CC BY 4.0 + ODbL on geographic records
+film/city/layers/FullT12.npz	381233	646e78c33f80ee8f681689532a061e9590da0370a3a9fc87fdfc92a1386f9692	树木、港口或观众网格	huangserva	CC BY 4.0 + ODbL on geographic records
+film/city/layers/FullT13.npz	421090	5ee3a7dc5f014d225e692923e26f22e963db530e153715f21b5fb06a7bb02c41	树木、港口或观众网格	huangserva	CC BY 4.0 + ODbL on geographic records
+film/city/layers/GalerieBase.npz	96762	d382bfa85e344b5331b65ffb2be325605d9ac71a55529b5a28cd52044b59eb92	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/GaleriesRose.npz	107706	c8ac88248c26f2f8e7881ec62c7f7d0250c641916345e6b1d185c2a856f57e34	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/GalleryPac.npz	3818	96c8519d282c3c43acfba8f5d231a6ca1b1d4416a76771fba5655273251e3b73	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/GalvaG.npz	198629	419b7fec2797857a8ac10d533cda9995d64337c94eea7d6b8eefbc5ed084beb7	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/GravelBedJ.npz	328196	6de689fc29ff88a6ec3d054c12f72196d71539f5d4ae5378a41bd6429d9ff132	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/HillsideB2.npz	1337388	dcf9700e8288b038bf2b524b898dec3db24e3028c3d4ba4be2620cddfdc2da09	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/HotelEnd.npz	2231	e71978fb779781488be0c62fc340f59cb46a081b2df7b4f4b67b27dcc7dc9cce	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/JardinBord.npz	13829	d036897383e9d52c5f3048bca2490c514e021c05f48e6aa5d6985fe316336f88	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/JardinOmbre.npz	1369442	dc63ecff6afa8e46e0912615289f7acc69be16169d3eb16f12a5ca81256f248f	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/LintelCove.npz	12974	b7cc09d11bf63c830840e559ff64d6ece3e1320b84eaf2bbf29d422c0fed5794	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/LintelV.npz	9058	425399b1c2e958a2bae43a253b01049b5730a44d61ea962fa05cd8f128fc35f3	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/LipGG.npz	196474	a682ce2bfc8b47c31805b3b721e3d1feed11c2fada7a704baf01e6d65cb31043	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/LowMyrtleJ.npz	984893	2e0ef79650d08b92085273dd6ebb3bcc06e70ea6cae60b7705d07a45b5cf0001	程序植被网格	huangserva	CC BY 4.0
+film/city/layers/MountainB2.npz	2518835	d9c41567774e4ad06d971961a72289417a0f145db9b6e00ed43970a8fc868d82	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/Palace2.npz	2298895	9d0191db427154c56c5a4b05b8e8f23337a6de5d69f454b489381c2530f17cd8	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/PalmK.npz	1549581	7b84ff702fc50b4e5e5a2503b1aa1dcd1e8173218702fa205e38298aa04f4761	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/ParterreK.npz	941191	e47551f289703afa0df92ed37c98ce420dbc291e4a1a5dbdbc519bc31086c5b6	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/PavillonK.npz	200280	70f96d62b50973d1f4fc2ee7188f79ada6ae8856d071b5c4591b1dbeade80b66	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/Plane1.npz	23005619	32385e79b29a0151ada5f3cfc6326c0631e973f075e7b1e36019157ad100f852	程序植被网格	huangserva	CC BY 4.0
+film/city/layers/Plane2.npz	18650876	7fc852987107a4a7b48e8eb417e250ae65d381654fb7b55c3bb2bb1830d59d87	程序植被网格	huangserva	CC BY 4.0
+film/city/layers/Plane3.npz	9602809	46c9e4cd1986709adcd9956ad73ee2192afc1f8be2bd4f7a5a3857b0944690ef	程序植被网格	huangserva	CC BY 4.0
+film/city/layers/Plane4.npz	23130611	3037a280e6be3f9013d3d609b98e6686286c6d6beec48ddec84d2b0f0eaba537	程序植被网格	huangserva	CC BY 4.0
+film/city/layers/PrintGC.npz	15012	fa482a039045bc668849e2bdceb99376c6a00d29c51150d07420a841033bb71b	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/PrintGH.npz	8569	1d0edb71eddb1789fe0ef629277d5024c5b1ad843361175ed5ead2364b60604f	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/PrintGN.npz	16571	13785391dbc05269993cd73b8b3135b775c177b8d55350f993b8545facc39cc1	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/PrintGV.npz	33604	eb7b66561313833b9a22f41de552682b5929ccfb02ddb65ec8d8dc5c127ad673	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/PromG.npz	1173805	1fe553bf17e6de8f7087cf20dbdb347ec07fe0b2117ce829429b05226378a2f6	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/PromQuiet.npz	999968	ccd8c8ed601e23229cfd3fb2b7159244847b06a277c612dd45deaffc7a9dfe2a	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/QuietPac.npz	646764	2419653972c0c78f5ec92f83210fd3104da6e615832fc7973e92448d3d3c9b8d	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/RailsBord.npz	27450	113c854d5545c6ecd5d50115e5831f4aa26ce42e0eb9ad8bdd5b2cc5f6627495	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/ReculZincAngle.npz	899499	73f24c990d46d1e6bf32e4e5d56148ca4ae71a2a9695526b1b92138b9092bb3d	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/ReculZincFin.npz	637405	29fd559687015e524b41f0f2a3ed1745753d52f5a1052f249fedb5da27f68b09	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/RetraitPalace.npz	2298910	c3717ca4f765d8dee37a673fac4a81d4a910d04717d45a7b170e036e1784dab0	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/RivageM.npz	6414611	3710b78de807fa91523ef9abdd7d5b6e9fe6e0d3c252fe8a549006cc35d9ccee	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/RivageSol.npz	6414612	faf66728bbfe2d8e60f359f028204af4ecf9cc6ef661876cfafc2881878795b2	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/RoadE2C.npz	739256	c24d9e84a5f380661847bc86f0a60af5ded6d1a748d3eef298fd372f4ad11650	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/RoadE2P.npz	563790	b44e2e7200d24bd51d0c9f60287af573482360cf804a441692d9f9b4a7335da9	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/RoadEApron.npz	424290	43e3e481a51a75f1bc84273adab070b9404f833fb420a52e6930c547bbe7a466	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/RoadEGH.npz	904602	2d433abf1f3decf7b2bc437a379154a3806469dcb6eaaa0735f7214a2cd1b969	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/RoadEGT.npz	425817	98ee8b24ee73cd4990bec17ea0ecdec96b2a8f2bb8013ba6b357a112c7ee1ea9	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/RoseC.npz	3907034	d640c1c2218d6c1692070ca72ebcfccb6663e23742b44c00592122588e2f7fa7	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/RosetteCove.npz	1942081	dc2ea210c6721647407e4a1f6988937996fcc0b4034bc596e1c0a8e499d91cc2	程序植被网格	huangserva	CC BY 4.0
+film/city/layers/RosetteJ.npz	5350008	52e5326f3bc6db2a3a820988ce0ac242bb1688eee82855ce7b64da85edd7632d	程序植被网格	huangserva	CC BY 4.0
+film/city/layers/RosetteLink.npz	10023969	25fdee1df190d49672a9e338611f8f97808f4bd77bdc959abd7729eeb3ee1cd0	程序植被网格	huangserva	CC BY 4.0
+film/city/layers/RosetteMid.npz	4733397	a4af25ac3f01e28d96b2d9b1288fd23973d28e4b63f82793400206a2809c01ae	程序植被网格	huangserva	CC BY 4.0
+film/city/layers/RosetteShade.npz	1201823	c780bc4a1573520d8332a5536e2598e412bf90f700fa5b4a26f4c6d5fdfaeed2	程序植被网格	huangserva	CC BY 4.0
+film/city/layers/RosetteV.npz	6960851	8203ad1c73999a3faf08a65bf72c8923d2150ec2363b7fde9eaec655699ea89b	程序植被网格	huangserva	CC BY 4.0
+film/city/layers/RosetteVista.npz	3114561	6ad620e881a3a6c4c7cdc87605a24b4da1fbe87e1835e87a36f9f1e9bb496c1a	程序植被网格	huangserva	CC BY 4.0
+film/city/layers/RosetteY.npz	9510503	78d22f5551e97175ce128927b5d9681fe89d341b0dba8d00e4c54f4b320bd215	程序植被网格	huangserva	CC BY 4.0
+film/city/layers/SafeRed.npz	3670541	0c3db39e89a7db7ab1b717373b9e9ff659e17e4e997b71eff97dfa7fd9c38d3f	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/SalleGG1714.npz	451802	8dff7fe2979a72c63fe630420999b787efedf368efd9187b62d0d6ef48a903b1	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/ServicePac.npz	58097	c9f4ef4ffd211f7f664ce828e3fecdbbdd10cea52f3d7436fd1575374c68eace	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/Shrub.npz	11944573	fbe97ed7411dd3ff90d8eb36f3cc76a4b0ebfee7fec481ce6db3f1c6230f4256	程序植被网格	huangserva	CC BY 4.0
+film/city/layers/SlateWing.npz	68159	9dc32dc106786da88ca7eed83ceed3b7408352cc7472a4135bafb0e78ee2b139	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/SoilLink.npz	29524	4120983476cf56d2dccff77c188d5c8ba3611603fb384c085a1497143f22eee4	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/SortieCove.npz	589941	af1ce26ae98fecdd57b8852372ae6db634c447680f74ebe12c85ebe05f753d16	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/SortieG.npz	600021	56293f4ef02fd35c72d613804a52e265109465fc8c4db17af515db7f980367e7	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/SousLisse.npz	5167	f2f6269a37f6293405f42f81d49b28e42a215c5337489c22804dfafa9eda6ef1	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/StandClipped.npz	554118	690a2b11cafa012f5c340715cd3d6d2b0a55aa1a38bfdde8ba80121ea93d434d	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/Summer11.npz	1609469	da6babec80b68cc6ce72e719a74602c080660241b9fc4bdb5cb70a629ab49a41	树木、港口或观众网格	huangserva	CC BY 4.0 + ODbL on geographic records
+film/city/layers/Summer13.npz	818239	40d4f601d3bfdb3e16a47787fbe93db9745eb9abb5b795f00ee2d5bc9f592b5f	树木、港口或观众网格	huangserva	CC BY 4.0 + ODbL on geographic records
+film/city/layers/Terrasse.npz	117254	381b6e423e59ed4a1c871b83ad6f8b6977d2a5e49650c66b96b4fd0dc06bd06c	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/TrottoirG.npz	33913	8268f2eca20f19582288f78e1af4ecaeb811eee0f2ca25c14c304bb04046321e	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/Turf.npz	10308944	83c3c728b1142dd269f201212245c0efbae80f236405940f3a12711e7586abe4	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/VirageLipV.npz	58747	478037bebc4767b2dd9d1f2366705ed35b404b543304897ee5c3916cb581485a	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/VoilesK.npz	372330	1b513a3d90e5f31719cb9167dedbc07ed8510dc52d309650c6d0147ef6a43e75	树木、港口或观众网格	huangserva	CC BY 4.0 + ODbL on geographic records
+film/city/layers/WallFast.npz	200493	f9d01f6dbc185cf6abb63833b8422dbad40fa040995e374b3e89b51559f1dd85	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/ZincLointain.npz	686752	faef205512dc4ac1a2757db3beeeb21d25dc591cbde5f956710d94183dfbd275	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/layers/ZincRue.npz	1839247	bed8d95449388f3ee4daa9ec28e871dfeda1e0301f906d6206b1e288e96b1e37	街道与布景终版网格	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/maps/asphalt_track_Diffuse.jpg	3779263	742d1d79560bd661d5871afc857e981e25dcd563bfd24385cbd063ebcaeef06c	原始扫描贴图	Poly Haven (see SOURCES.md)	CC0 1.0
+film/city/maps/asphalt_track_Rough.jpg	2182047	b934fb6fbe05770df95fa94fee3a12d45eb121621ce96e9b262f403d49ee493e	原始扫描贴图	Poly Haven (see SOURCES.md)	CC0 1.0
+film/city/maps/asphalt_track_nor_gl.jpg	3694762	d9c635867ed0e022580baac711e0dcff679f8301cd906dff162be1bfbad8cfcd	原始扫描贴图	Poly Haven (see SOURCES.md)	CC0 1.0
+film/city/maps/farm_soil_diff_2k.jpg	2841569	c86b4e3e86218fb06efb69691a7fe25a61dab82fb0967542b33fbd5cacc5ddc0	原始扫描贴图	Poly Haven (see SOURCES.md)	CC0 1.0
+film/city/maps/farm_soil_nor_gl_2k.jpg	5895886	cfbf20c26de00d3e09a1546803b4f0a71a4d78938e4f1e1eeb37c049249e1240	原始扫描贴图	Poly Haven (see SOURCES.md)	CC0 1.0
+film/city/maps/farm_soil_rough_2k.jpg	1080408	f12bb70c420b1bbbf630c7b1b509371be43ff2418f131af1e2607a39dc181cb7	原始扫描贴图	Poly Haven (see SOURCES.md)	CC0 1.0
+film/city/maps/leafy_grass_diff_2k.jpg	4766204	8e1c6d21365d4b89bc5a35ab664da98a78dbc3ab9ba6100474881c8619a5b113	原始扫描贴图	Poly Haven (see SOURCES.md)	CC0 1.0
+film/city/maps/leafy_grass_nor_gl_2k.jpg	6047262	df0cf0ce96e653f033e5b934d5b12995464bda027aa53bd12e329be889aa9f45	原始扫描贴图	Poly Haven (see SOURCES.md)	CC0 1.0
+film/city/maps/leafy_grass_rough_2k.jpg	2274652	34e1733bf4064b6950a575ff57e78c8b7ff71b63749eb48a49221bd65de6fb4f	原始扫描贴图	Poly Haven (see SOURCES.md)	CC0 1.0
+film/city/maps/metal_plate_02_Diffuse.jpg	2604239	2bf77bbcf18c862bf1e1501d1953ce9d511e80df6305b46e2f38b788bd37b581	原始扫描贴图	Poly Haven (see SOURCES.md)	CC0 1.0
+film/city/maps/metal_plate_02_Rough.jpg	3818263	7abccc92dfebe4c6fd21b57b4de659a3b8be7747434af39306fcff2059927734	原始扫描贴图	Poly Haven (see SOURCES.md)	CC0 1.0
+film/city/maps/metal_plate_02_nor_gl.jpg	565185	1da6ddb0f455d53636754b3b629942e6aec2f77fafaf6a53cee102ec107854c1	原始扫描贴图	Poly Haven (see SOURCES.md)	CC0 1.0
+film/city/maps/roof_slates_02_Diffuse.jpg	1838933	5be7e739997e9f5560b07ee42f335d7ad70213359d48cbffc9c04ad129e9a2c4	原始扫描贴图	Poly Haven (see SOURCES.md)	CC0 1.0
+film/city/maps/roof_slates_02_Rough.jpg	1126001	641b51370745e7e990c93542716bf46219e7415808a4cea999bb3f0683ec01bf	原始扫描贴图	Poly Haven (see SOURCES.md)	CC0 1.0
+film/city/maps/roof_slates_02_nor_gl.jpg	2919261	4ff2618aa5f2eac52f728b8b4f7e715d87c410719effc66eb6f528378ef9f49e	原始扫描贴图	Poly Haven (see SOURCES.md)	CC0 1.0
+film/city/maps/white_plaster_02_Diffuse.jpg	2568315	0ca5245ba70777d3e41ff4566c9f8d363855461891802c55cb7dc0f6f85f084e	原始扫描贴图	Poly Haven (see SOURCES.md)	CC0 1.0
+film/city/maps/white_plaster_02_Rough.jpg	1604444	a3dc1911f6e25d88fdb0031fe0cfb602eec5496084c508774c60691bed087417	原始扫描贴图	Poly Haven (see SOURCES.md)	CC0 1.0
+film/city/maps/white_plaster_02_nor_gl.jpg	3379814	083579b03a8f31ec1886512e5972f3b893610bf26a2098f97910e0f46745cdc9	原始扫描贴图	Poly Haven (see SOURCES.md)	CC0 1.0
+film/city/maps/yellow_plaster_Diffuse.jpg	1431013	17bfd8be29801531ea5477bfa6c4545ea68adcad3f589093193b643617ae34ee	原始扫描贴图	Poly Haven (see SOURCES.md)	CC0 1.0
+film/city/maps/yellow_plaster_Rough.jpg	944337	19539f96c53a59c73ce85c47e2cdaa13c2cb9c120e655188709b0b6ddbb1fa0a	原始扫描贴图	Poly Haven (see SOURCES.md)	CC0 1.0
+film/city/maps/yellow_plaster_nor_gl.jpg	1841039	9c6cd2ab745790ffb153f8c6e2ce35941f460fef1b7bb093f4f43750356a1465	原始扫描贴图	Poly Haven (see SOURCES.md)	CC0 1.0
+film/city/materials.py	7141	5f3799279650ed903109829a42545d1b129823eae27a1b2810efb999a48ff90c	路网、地形、城市与 FBX	huangserva	MIT
+film/city/osmbase.py	845	3c977fea8759096fc2e89e8bda9e539e40176c868bfb3b464a780725e1c403c8	路网、地形、城市与 FBX	huangserva	MIT
+film/city/pal.json	2907	1b47d1d35618fe9880672cfbd4481f1ba2e30cc75b77831c097c6cb2fd3830cd	场景调色板和 PBR 参数	huangserva	CC BY 4.0
+film/city/pbr.json	293	25692bd5c9da089591a5cf0fb3d5494a88f5c54de08e026d6873b9df6c7cd688	场景调色板和 PBR 参数	huangserva	CC BY 4.0
+film/city/plants.py	2463	5245060c0a00d7a5405f0a0ac2b62024dfbf7d9ec387a101983c961ceb52b20c	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/INDEX.tsv	26562	2b85a3c926ac3effa99d20b27853c82a27cf0d4ff5815f605cf87905dfab916a	指南、来源与清单	huangserva	CC BY 4.0
+film/city/production/README.md	10975	ecfff8bd8850578d837dea8e74517e75f5ee6b51742480995ba177d9e937da2b	指南、来源与清单	huangserva	CC BY 4.0
+film/city/production/apronF.py	1604	9880e38e13af1fe08e358eb74ab4c48d62bc8fe527e02111a1a263751af9860d	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/art2.py	4001	03988d6a4de3f09ecd110d9c12c1f74199b738162d73508a36037774ba73d9fd	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/balcon.py	1524	060aa98b7de77574ac2207693fd078e74e04f868ccb338825b9f4098e327d23d	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/bankBase.py	2117	3f869a9d6c30e26da5fc8740959443309b6e46c608a2ef64ee64da24961d6c05	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/bankGarden.py	1466	63c225157594a9405d8fbd9f32a8aae5c773c44a374e0af24512495b6e087050	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/bedJ.py	4344	9b427d3511cee3649bdd1697666e0bcb790e152609a2fc2594cb409ae50ba62c	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/bolts.py	629	ff0187e602c4f69fcb6e5cef798d6322260b2323577c0ae21b4f1d322d69e208	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/bore.py	1633	978352f18ee9de380637255bb5b8ce62d7ddd93acf3a3e3d8d1bee0f028fd182	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/botanic.py	2039	d7542b4c2e3baf320c14a2799911a0a5965b2289cafb97c31c5b2fb02f035211	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/breakwater.py	655	e8f51532cec1570648a083901d5943794e0c6af98a90a8ca28fec6130bed393f	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/camD.py	187	b807926f6d30ff7e2f8135f105fe1dec894317aaf75ca2a335d2a3695f872415	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/canari.py	1480	deb24a988c2952388fdce6694cf571191732f2db220a0ca6f1a18f28a278c9b4	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/capG.py	1021	42cea393e2b5cdf92cd0156e8365e8c991461252959e07886c6a4ad5088eb74c	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/casinoC.py	7575	a6a6b84eb93c15831ae7cf7e18d77f5164554ef069f0fa80e8ecef08e19971a7	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/casinoG.py	2193	b75a4dff8072998681511968c44b9f97ffabf65d5e3bff4d7315a720f56e9fd2	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/circuit.py	3300	d60a01037ab92410fd5546ce60e9e0e52c349844c0f2fcf4b71361be3cae97c4	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/city.py	4936	08e3b6841a9270f9001f5f136701773478e49e0db4d34565fd7d012b9da20fca	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/coast.py	2829	0db47ecbd9ef4e329d39d40d5d3c16b2f01286e196c73fcb1e83881b403e8905	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/coastFix.py	592	f2e075fd68f813b657f6dad0f51e462cf4b023d97401dfe40f0a8fcda2cb43e1	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/commonG.py	3756	1a6017e6b8404c30df093d6ae5fc2daea319e8b1d15e55a7df0873ae88412ca4	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/coveFix.py	1348	597b9a787dc358a84bfe2a6bef3b030874f0d26bd0dd2e82c2d2668bbe6274b4	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/crowdE.py	2509	a441c49ad5dea0d3e5ccfc73c9f2038508719563ca194a929b9eaf6bb0834d29	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/dialE.py	7722	5f4031ddc498a406473a07dc1b15aedbd57118fada22a7aab8006dfd2bb511be	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/dockK.py	1052	5562d44b39fff4af178a2aa7b3b3d794637242a4a9e6a4e1bdce68e043c7276e	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/dressRows.py	324	36c8eb4d8483b487eea36001982c255d30c6b9f7c75d9b5cf81d280d6f4edb8c	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/escalier.py	2650	a274986cabaed8fd26cf1cd38c170c9b864ecd6bb899aae0c696b6ff682adb51	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/esplanadeD.py	1882	d858ccdbe013a69962ff2085a0e3a17a9a66124835221331b1c194f5358b4b40	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/facelift.py	3068	07fc587a2d4f1832ae97d0b06eee446fe11c95e12ffadabb529df3adccef4fe1	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/fairD.py	3025	3189f21a581e38f6419f001409a6eb7486704e7a68c0ccb22f77f9838a3cc029	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/fairE2.py	3296	61c141a52192ffe748c6ec7d9addeba9833d38cee25953b9af7abe1ad88e0d95	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/fastWall.py	852	ad196e14e0e6e72136947837c2d0992b60f4f3076302260e5122668e88814fdc	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/fillRows.py	3964	9d4fc6689c9815a8bbb2bdfe9260777086df347aec5d843ab0b861f7ce60b580	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/fillY.py	708	11559d43963a571e3a3627c6a9c67867a6aad6b06be1ac156829446f6466d858	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/finalHbed.py	865	e63c8556073e14774cbbc3ae1ec18b292c37d58e97a5deeac714d2f4ca18500d	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/finalbed.py	2294	2724dbf2d2975f918356e0827d9a7e77c375a06c72741cfc96951f408985b32d	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/finalmeet.py	2455	b7294072a559a9bea27f99b5eb7294ff7379e144232c696f2eca3e4210ce2ca9	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/fixBeds.py	1234	8dcf27c13867ec59289e9c3de8f9c85e2167de402a19b2fef4ede105258c5664	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/garde.py	2455	fcd8b1486329dced9627bf1c9ff7bfc13e27f52896d8fae1b518c92892fb12a2	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/geo.py	4270	28dbd54dfb9f2b644232f4e987877e50c884f90ce8987cafb20dad1cdea6f5f8	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/getlod.py	203	c787badd7504c0b901e2a00cd26aa72ef97fec1e8ca1772ff2bd6974a11e7a2d	路网、地形、城市与 FBX	huangserva	GPL-3.0-or-later
+film/city/production/ground.py	657	b394d35ac38f352c03f6a66fab61555c10d8586f16a8860335c035f5c57db7ee	路网、地形、城市与 FBX	huangserva	GPL-3.0-or-later
+film/city/production/hairpinC.py	4905	900d43dc834161257e0a6a739a5570bd9b76dbe2cae9a22f0c679164978e655c	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/harborF.py	7435	c6a256de78cee580e7a9117ccf387e2e454c742eaa75596023bc227f1788f8cf	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/hist.py	435	ff8124d478869c2316039821c6f783893cced693b3cc3dc649e3b184b4d15fd9	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/hotelC.py	5527	e17134337d2fd593e17937cc7b4d33e6f541543d7fa1c700b5b4e09210967573	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/hotelG.py	3028	f63d860aff53b4cd6373874daa94864e64ae989e301b8228abc0476e893bb5e6	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/hotel_source.py	1587	4ec5d10c0ec45260166ba696a41d71113f1fd54333abbe5f9d2bbe9aa1f8c736	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/icons.py	4474	1d5e601d06a59663225dd09054f2aa7ace45ec39703c2cf75329a27f2bb3ba06	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/inputs/GPPD110.json	8758	1e976d463de3d4cbc4116e53734b9b348ad07932d380deda6af8599cd777f1a9	构图、地形修形与种植坐标输入	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/production/inputs/GPPD11H.json	8758	1e976d463de3d4cbc4116e53734b9b348ad07932d380deda6af8599cd777f1a9	构图、地形修形与种植坐标输入	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/production/inputs/GPPD11W.json	11479	b02cb1369cdb8b98a3c79743443ff1f668c1fb9aab7c109aeb07a579c51cca73	构图、地形修形与种植坐标输入	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/production/inputs/GPPD120.json	9452	c4b20c249b819568b537b32647fc0acbd93b03c3a148ccf3dd9ed0910709bb24	构图、地形修形与种植坐标输入	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/production/inputs/GPPD12H.json	7726	fd1f0f942fb9ff11603c62b6312f64bd8ae4bfc09d3f3bcd3c862df45106ee81	构图、地形修形与种植坐标输入	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/production/inputs/GPPD12W.json	8805	522660b3d2b52ad3c792e9a65df9702e4bde642f374ff8b6311dc92da62af5bb	构图、地形修形与种植坐标输入	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/production/inputs/GPPD130.json	18867	5d1ca73524664b4d12e7173f7a5dab7c80161ae1f2f1a6b1d412bd8de87fffb6	构图、地形修形与种植坐标输入	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/production/inputs/GPPD13W.json	18862	6c7b22306f7565dc3dc8ddf7787cb9e15d3a98dfafd84f0721b2991f084ec11b	构图、地形修形与种植坐标输入	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/production/inputs/counts11.csv	104465	3b436053eec340268b40291f6eb0f00ab60e8554b20ff9aab1197ec4c620a7ef	看台可见性及行坐标	huangserva	CC BY 4.0 + ODbL on geographic records
+film/city/production/inputs/counts13.csv	263804	5d4cbf2c1f57fbc8e976ebe953d9419784b12b07d4c9f1511202ea8a75d7c301	看台可见性及行坐标	huangserva	CC BY 4.0 + ODbL on geographic records
+film/city/production/inputs/initial-treesF.json	4503	0f3725fe7392f01439f786038ada1f4cff292cfe36d240a78ae24c87a70d6760	构图、地形修形与种植坐标输入	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/production/inputs/palette.json	263	be71b145e332d49dd2a1313777377c9ca04e9738c6f3e1b7abf657028975de54	程序表面源色板	huangserva	CC BY 4.0
+film/city/production/inputs/quay_trees.json	10268	680ee1361e0a7dcca9cc35f4f926f27a8f76974e752f935013d7bf695dec54a5	构图、地形修形与种植坐标输入	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/production/inputs/shore_adjustment.npz	23525	7d618521defcd5ffca0ab3fcb859f7aa17e05a3838fff9a168e965de1c0e8f2b	构图、地形修形与种植坐标输入	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/production/inputs/trees.json	22139	17c0510ac1879e6ac124eb2ffde9ecf21c931764126704a264e946aab07ebf6a	构图、地形修形与种植坐标输入	huangserva + OpenStreetMap contributors	CC BY 4.0 + ODbL on geographic records + DEM where applicable
+film/city/production/jettyH.py	3907	bf5365e987bc476e1d63719c8de6b05f8d20849945e6d1a91c40124fb19ed928	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/lastFix.py	1687	ca07b3b38272803bb7e8fb53c7a3212c99713683050801f20498be7c06f10555	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/lastH.py	413	9ec159df251b4bf8e4123485c365d1e1ca9286153a2187385a94fccda177d005	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/lawn.py	100	d38c853e6d0513979c38f83935a3492a67cb6deb0223be6101d8e1408768f8be	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/link.py	191	ed254cb1c88607783df1a6494f9fea7a917c5c887fbbb920537b1459fc28ab34	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/lointain.py	1459	7634c3384115edf3eb281f6bb626ef9aef71ba5f933f56b67a092d6689b95513	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/maskD.py	1169	e4823640568dc4fa6442b30f8166d562aed99938a4d92a56deecccaaa0b13e81	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/maskG.py	1187	fac5f29f1f5254b64a44fae29a4f089e55fb810921430fdd5bf2da0406dc1518	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/moreM.py	581	f74b5193082298c39e4e9a321b5fa4492e9d5ad18aca65a9f19ef62d365ba4b6	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/neutralWing.py	1571	7d06f85a9ad0e010e8c53bfe0a757543560b624c8ab6c438e92cc15ebf8c0580	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/osmbase.py	823	f4d8af874363aa2aafe8e362ef8253e07c5ec34723bcf01cf08d446afa53a8b9	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/pack_layer.py	1583	d096f62a78afacacbca1d05f5e84f5931ca828f1dc1d28c9ec5ca687f4e234d5	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/patina.py	1088	2592cfc2951e71c300f228c4d5857b8002af1c32bb23fe8b97f878393a5b9db8	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/pavementE.py	2744	9510da01d6b3eaf5dfae63f34e6310d0e379abf6b54493f3dd4c571d9bb3ddf0	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/pbr.py	2254	f029a46e2140d16d2ad741dd985ffd8fd4c6f7b985119dd6775e9f131aee5e3e	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/place.py	3208	cfd351f7cc8927adc56b801f52d84c45dab23c131d5d7c556644fcba52661997	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/placenames.py	784	e15fc3d97d256c8b6e8929f3991b821eaca6e0b86adb412606ece3fb91d1ba24	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/planted.py	1434	df9ca14867c15d5c42486d785f013ccc12f4b50b2d12caf63e8400e9ca918f57	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/planterH.py	4922	a44555a0e8ae9151974e3561fe67fba34a0fd332518af48a2ebd429c72f6073d	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/polishH.py	1142	88e64e1deedf7a630e2c8ef54e5f48505dc67cfa6b81eda42abc270c39420c20	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/portB2.py	1372	46f5fba8b31a156b60198ced9c9090f82a128e13e45c52a1ee1f3b0fb269f5e6	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/portD.py	8714	5e0c7956c0bf02d32850c453af140c7d18a02736ddfda10e04a9372202d97064	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/portFinal.py	5828	68ad235ef4c5d19e8a7ab00f13388f32887b485234c19f86012884dbe1146e5a	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/printF.py	2295	11f5b1ff8d91bc594b85717253f39b8317d6105fb095110ccc6e23f7ea1367dd	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/proj13.py	214	6abec72e04e6a09e3552d7419b8f34e5ce863adc08178366cdb48f148d13ad36	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/quayG.py	2379	51602191578c22ac2bd8758bf31e0a7028c1c2f504b202182ce013a181b05e83	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/quayJ.py	2645	a7ee15c91a6bd4853a8669154e9d7770101e7efc6929cf482cf0f481a1c36595	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/quayLink.py	1753	c2e52df553947b09ebccf78ccf3fbe7f7e7fccd44bb7e3a35d9616741e052c48	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/rayRiv.py	619	2a16c3a7bd6ca366ce53eb9dce11237f86f60c3cb13ae809620bbd9d6ec6dafc	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/readback.py	772	082501a351d8d2daf421c59900a3881727a1ea00d294c0908b433ef6d2dc08d9	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/rearStone.py	1243	b6eb08cae870cb047312a21c3092b0c25885106469cb53871f7d762489884db4	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/rebed.py	862	3e66d7ef77566435bac76eca85d7b68b7751e21fb5c76f51e5b8f2411ed2f442	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/redEdge.py	272	c7d983b1d6fa58a48c1df195573e8ecb70e6c5dfdbeef8f7e8446755321914ea	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/refineH.py	2904	394c3cf11666e84290b7668c1bee45906fe2b58ba6313d4bec08c167de1a3083	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/regatta.py	710	abf1a834356697e25109da1d9768ddf5ac16c35f35fdf6190aa2a415976fbc82	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/rev2assets.py	2172	11ee2ee44cae3985cf93c94f1a3e053681ee083076bf2f98af1a4cfbf2edf267	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/rivesE.py	2498	a7dfc04e008f00f8bef631c0cf566b703aa1b7c88d5f3b8faf64191f74d0bdb9	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/riviere.py	1259	f4ec12a6313df978b764e0dc2d73ebfe2f9d7f14e6e6eb954b6a4fda5cbff617	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/roadC.py	595	32d09d2bf4a7652c7f53abad84b6e76037373b8cba9327eaa2ee6b589f779bea	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/roof.py	172	3aad62ba0cd8e1f64de872c59655a16498b34fd10c24d0e21876d3442abb3940	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/rubberF.py	2719	afb4ada2eca43090782a72c72021f891f09768927cdacb267526b952d091324e	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/safeFront.py	3705	09c672307bc00552be5098d94230ec65ba667186e17db98c107cf6e515ddc4b3	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/safeRed.py	594	b66e50933ccab249f9445e52f4aff1ae866772f66a1e8896bbd8ffcbf2e85205	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/safetyQuay.py	3817	3513cbc5a100255eab1e22612fc99b3c0bbdd2ddd48e09fae13b69b4b286c597	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/scrimG.py	758	a18a0cd2960d58caa4f10305114dc047d50ef42e58f6d2af4f345fb89c13a3b3	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/shadeSlope.py	2354	70d50f5063365c808ea6d0349fcbff7ee1af890418e630b1b6c9dbd9c4872f19	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/shore.py	353	3895e00f5a63080342ed8d2e7dc885888c638ae65a7c940b67a87675903971ca	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/signC.py	109	007433cbb42cd5b717ddeee59796fe84a3476e0b8186a74438b365179696f840	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/signD.py	75	7679da116bb3789f40481d1f1730d6175ab1952fbf0c0ea85821c253b708b3e7	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/slope.py	1129	dc448291f56c35e477bcd95c3d9bee047a7d91e2c98886409d6138f7fac5941d	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/sprint.py	191	ed254cb1c88607783df1a6494f9fea7a917c5c887fbbb920537b1459fc28ab34	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/stone.py	851	89c8a5cf9420f39563fdc9ad7b475aa6b584a58d024a264fa95631f9796e85ea	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/stoneApron.py	1887	b3ae0eee8b0e921b357b84000e06c4f4337a35cfbedfe81ba7585d679f06a82d	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/streetV.py	2557	fa12c77f9e9b3b7034d79477c0b67db67b01d622d0821cecb2bf0160cd2859ae	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/succG.py	741	c999ee5d899a67e863c4fb9cb5eaa10b39efecf5544b12d01da7879613b0ed98	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/suiteL.py	490	bb9883253f3f1ee1b71ef196feeb8cb755125c5cd843abb6f82097c4cabb8eb6	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/summerHair.py	1602	8d7dd6645cddaf342138749fa3e1e20e1721d9a0ea9610ac671c18d8897f9262	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/supportRiv3.py	3789	f3ea8d8fc1ac697e0105a1055111c9e5f7820e7297bd284d9ecc9a828993e078	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/tailN.py	1627	6e020e5800486010939b140f4137bed39dca3ea5e3b0e4fb30c38ab413bd7317	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/terracesD.py	5541	4f0f593ae317bf76106e536b41882a4417f03e97dce1065fae5b988355194efb	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/texture.py	723	a6e6955baa4241a05b173437f5d644b90db1c1d9989696e505399fa0d6170c9c	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/track.py	4385	8bfa437a93e266b97984d797bd6e28cb12140fa1ee81ca4b42803076371e8cc0	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/track_city.py	3201	fae12ed35797d67e764903bdf086803d7fd045da77b91b91fe075a1f05217d47	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/trees/extend.py	1796	42d60e0af7c92046c38a6c39b7d7e0cdb99787ab469d5cf0b65ff0c8ffe2a329	路网、地形、城市与 FBX	huangserva	GPL-3.0-or-later
+film/city/production/trees/extract.py	1320	5c6b19f499dd5b2ed58050e68cbef73697ffc44de74091a74152ba491a1240aa	路网、地形、城市与 FBX	huangserva	GPL-3.0-or-later
+film/city/production/trees/finish.py	1127	84fadbc6cd99122c6613b3a455dff755ff4b8125b368c2d74200d64f6af10d4b	路网、地形、城市与 FBX	huangserva	GPL-3.0-or-later
+film/city/production/trees/finish_shrubs.py	691	f63d8e77eab180a640ac6e3e1a38bfd221b036936beda5ddf8d949ebb5fdd92f	路网、地形、城市与 FBX	huangserva	GPL-3.0-or-later
+film/city/production/trees/graft.py	4909	f9051b7771556c1e37131f7dc2bf37f992577294d02b05ed24f0f98e45fc0ba0	路网、地形、城市与 FBX	huangserva	GPL-3.0-or-later
+film/city/production/trees/graft2.py	5132	7e7e6fc6782cb6bfeb45228a6ede0b5afa6705d50d8eb471af719f34052cd863	路网、地形、城市与 FBX	huangserva	GPL-3.0-or-later
+film/city/production/trees/hedge.py	2014	eab53ab30dc447e505e523e06e8423ec2645e38f64e6ca301bc91e313aa81283	路网、地形、城市与 FBX	huangserva	GPL-3.0-or-later
+film/city/production/trees/orchard.py	2021	813b20e698992b2b04219218d39d81bf47725ccdda9e823cba9e577839825506	路网、地形、城市与 FBX	huangserva	GPL-3.0-or-later
+film/city/production/trees/plane.py	16073	db21319830a344188d1f4f7ef8e444446f9a3b9749816b5382e4667fb236bd69	路网、地形、城市与 FBX	huangserva	GPL-3.0-or-later
+film/city/production/trees/row.py	3190	e786293f0dfb1d44a6f7dae4e92eeb832c815892b5506c092b387e78c114b45d	路网、地形、城市与 FBX	huangserva	GPL-3.0-or-later
+film/city/production/trees/show.py	5300	fd3ac359d0d21363cad2b294968984d549669a0265befa8e0744a6da2594af5a	路网、地形、城市与 FBX	huangserva	GPL-3.0-or-later
+film/city/production/trees/shrubs.py	947	111db7b6f1443ae9af463b5fe66d7db35727f2bcb69089a84f76120f1f7a6bc9	路网、地形、城市与 FBX	huangserva	GPL-3.0-or-later
+film/city/production/trees/stats.py	746	63a1f441dd26325a937acab5afbc7976ee5e794da9f3ecddc79c675f60f246d8	路网、地形、城市与 FBX	huangserva	GPL-3.0-or-later
+film/city/production/trees/veins.py	1221	a457e858f96f3ccb27842d3ac8d23b5cb376f76c5168bd338edfe5ecbb1ba927	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/trees/wood.py	1218	f77523e8897f89d768cf4cdcb3aeace2014e06d1180476c8c6c6551e6ae7096e	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/tribuneG.py	183	e57ec010068ad8d52a63da7af7827d6c8f121586e657df1a29655732b4c7d6d9	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/tribuneR.py	1746	dea0cadfdbc35f0effe7b54aad9c2d2edea0bbbb47a3cba0f2f537671540c9fd	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/trimStand.py	659	9d095bb83120ed345e028d9fe62ee52901bd839cd0b122741fad03afecef4e4e	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/tubeD.py	120	cf7705e10d103b6604eef1531dda504429e9575d3456b4ff2eb8c0d2b34b3a6d	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/tubeE.py	3361	b60e29d51e792b13efa12e07b0148fa54ae557761ca569ff4b09e3829ec3287c	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/tunnelE2.py	1516	3b240f7ee760dbc072aa339b5bbc34a4af819332e6d75afcab917786c1606d1e	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/tunnelG.py	1338	30561015a890805c955f1c2cf824717f41651b7826af66f58c0bed643e15c2db	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/turnG.py	1034	27c25fffeee73c81053a9c0e8d02fbeac7ca858b171d9276eff5c4e062269ed6	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/villaFinish.py	1481	a6d13247106ba40ab1a7652405220678171aff66e103198cd8df6cfbf36d40d9	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/walkG.py	382	6d90e26b4f671243e3ec536029ec4e5fec895bdb2f5a197750da487f66c50180	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/worldB.py	2660	d1d994e863880f2359ad3969b278b15c2733dd8d03699477ce785e067d2bb6c1	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/zebra2.py	475	c32af6f278810632aaf8fee3eb1fef0ccc79556933b5f840fec9948e57eccff1	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/zincCorner.py	1095	cef577151ba5533e8bb0c7661cbf35383d16605b95fa77ecee412c082c136cf8	路网、地形、城市与 FBX	huangserva	MIT
+film/city/production/zinguerie.py	1496	57e5bb826c635242c2eed3b39ea6a9d88749bda282cf835eb561c943ffaeb0a3	路网、地形、城市与 FBX	huangserva	MIT
+film/city/rivage.py	2057	71c6e2f7d573e7c9a7364884dc32a07716206cbd371205e3778707f59378f5eb	路网、地形、城市与 FBX	huangserva	MIT
+film/city/spectators.py	3179	5534fc0029dce09abacaf08997eea6213e8614d01fb44943e7fcb78019043681	路网、地形、城市与 FBX	huangserva	MIT
+film/city/square.py	15735	8a3336a3ba38b24a69b895fee80b834ee922f3914018c98b6d14b5c363b9cf78	路网、地形、城市与 FBX	huangserva	MIT
+film/city/stands.json	1062	31ad7b1b5f3d91629bb14469decd769520f73d0045308f32fd1fc02d12014c5e	泊位与座席	huangserva	CC BY 4.0 + ODbL on geographic records
+film/city/tex/ApronFBase.png	7837935	47b052a4abe0e049033e16e0bac8e30e59bbe3fda7cdae544817f2c3b652403e	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/ApronFMask.png	746843	18e9caeeb852b56a62e8630d6efe46340a2569b59ee9df696e58dd4b995e598c	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/ApronFNorm.png	1440478	2eef3e1d0235ff5346683c220ce5247c39ff0d1ed2e17d0b1985ea08045c246c	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/ChalkBase.png	1785291	bc8843e1844b0140e4a1fbe979acc2b827fa1e2812a48d35df8cfb13b2c56335	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/ChalkGBase.png	1561865	b5cddf7e0c966a9164986d2a3ec1b456410dc4c73b3aeba252ea3a5f96108d6e	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/ChalkGMask.png	746843	18e9caeeb852b56a62e8630d6efe46340a2569b59ee9df696e58dd4b995e598c	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/ChalkGNorm.png	1440478	2eef3e1d0235ff5346683c220ce5247c39ff0d1ed2e17d0b1985ea08045c246c	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/ChalkMask.png	746579	912abf47e051c9d09cb633d6a1bd91a49a0ae649cf51de219cfa4da4c8e512d0	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/ChalkNorm.png	1346895	740a81e9fc16fd2191dc5f13514098d1918c3670b80c02c47fe6b361c078ce30	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/CimentDBase.png	2386379	d5d56401a7dcb014a59c2ea1f990e5d3a4e303ddac8c8f2c7f332de82ae3b2c3	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/CimentDMask.png	752764	298b1ea028a8053b1e2d08c75b5dc4e802b2ebce520f20244c11a2aebbd4d251	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/CimentDNorm.png	1509078	0d32dcda90c581e63f9f3fa7ae32022b6509a54af0359cb1bcbbd0364b0c8712	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/CinderHBase.png	11235022	e6aab93b716bba7ad852a10648cb2bd49b186ac3420b54ded12b5eb1c0779e9b	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/CinderHMask.png	2916991	3dea9ef926515d754775b2b7322fd8e30a4e135aa257627822cb8d465203a9e3	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/CinderHNorm.png	6319052	7d53048dac61f2899dd1cf536b9636a642266f44852314966224832e19344c43	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/HoneyBase.png	4602777	102c7b8c8a56a15a3c13d9a479cdb3eb52c54d0b193f173e82b40064c02c64e6	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/HoneyMask.png	2094495	19e4b99151c3a6bc703af4787ebcebdd0d6fa75ed5bd96253ec9585204b0f31e	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/HoneyNorm.png	4297998	38a4dd205bda4757b388fe0fd1042f974e54f87d3bdd3fb8f7967890f53c0ea4	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/InoxBase.png	2850484	2a8dd724b1da0c9e823238f8f133b77523ff888bf7dbf4bc76e9c6becf82f0a5	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/InoxMask.png	4826655	e4ebe8b0ebc28a409d1a2734d3cdfe6ac44fea28fbf1f8209f4862133697f9cb	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/InoxNorm.png	975903	537926eb3b52ef1655c02d36882015263ee20ef2b2bc198b6dd670a76a5f801a	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/LawnBase.png	8538873	95f9587728aba7818fb76b5b5b60505b563489f18eceb3b579c2ac069775087d	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/LawnMask.png	3096586	c1c7096a168c127b9605a16103f159827ad4f8c6e84e7ba185b935a3444d06c9	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/LawnNorm.png	9434175	55c233d790b4fb95ff7ea7d6926e467e39959d2de8a584bfbd5caa7e45fed4c0	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/LineDMask.png	393733	701788306a9b900a14297a524a0829bc2fe30a4266e60ae95353efdaef153f8b	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/Macadam.png	7976286	e5198a5eb7ef649488aaa33a7903431e7acb03d62df6bfb46acc045c2d3867e3	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/OxideGBase.png	1712980	c12218a4da0172cdb9cf285410f87a628f0aabfb02e5ff3bc2f072efad15bfc1	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/OxideGMask.png	746843	18e9caeeb852b56a62e8630d6efe46340a2569b59ee9df696e58dd4b995e598c	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/OxideGNorm.png	1440478	2eef3e1d0235ff5346683c220ce5247c39ff0d1ed2e17d0b1985ea08045c246c	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/PaveDBase.png	4383342	5197286da64e87cca8d8a51ba152453949cdaff91184745b02e27f8d569e0972	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/PaveDMask.png	2987644	03cfbad70fdfd6dd0fb655fd6cdb2243d31cb1b126dd6ab0f6248b7f625ecf15	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/PaveDNorm.png	4905927	6ff67d3a11dbe72b6f4484de90d4eab7d3199e63f3b80a8243181b48ccba504b	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/Pavement.png	4424238	82abb92dff05cf2a7cc9c84b36bfa0031a0a0f08d3ead45abfd18b506fa45e09	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/RivieraBase.png	1724577	4e55975edb01371d23d4cf8c99b7efa91fcf56a9e5a074b818bcf9a833283707	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/RivieraMask.png	767045	f0e295b15bb8bf36544792410a92461170f9d2474a56d077b2946a5e66592498	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/RivieraNorm.png	1308433	3e7d820f2b87df7d53c22a8a7c630e09a54329b62be1bac81013bd248f8794ca	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/RoofBase.png	2934564	2df6c4d2a1f0054f5eed55cac401067b0d86ef4aae45a624979e7dcb008d7c54	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/RoofMask.png	2183769	85d5174fe9ee912359ab8604d652b12f6235b9af633923fe9899c4e2624a90e6	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/RoofNorm.png	5884353	4938d280bcfeeeb0a8085709beeb111c3177a0d9a871695bc32ecc97762b2130	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/Skin_BoardGreen.png	20812	8a66e0d92bc5f0332f88973343e4101c9b38ba59d753104ae2766b33d6f379dc	原创地名牌	huangserva / DejaVu Sans Bold (see SOURCES.md)	CC BY 4.0
+film/city/tex/Skin_BoardRed.png	19806	a8617ea0ffe5f84cdf083d47010bdcdc15c2e73b56ed7b5432f7961f3c802bf1	原创地名牌	huangserva / DejaVu Sans Bold (see SOURCES.md)	CC BY 4.0
+film/city/tex/Skin_EcheH0.png	297550	adc0fff0b40dcf55e4f210abf42908d48f7ed2931a7b8cb698a779cbcb14b686	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/Skin_EcheH1.png	324260	59ea55138838af4b469772634b389a6858f7982659b27529e212b55163d570e1	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/Skin_EcheH2.png	313298	839c2e4a725d9e24e7be263d1a823540c5ab3c4c6859a2a84b18099fc31891be	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/Skin_EcheH3.png	318081	08cae4d034d75ca51073fde94f4019946272c40956ebbe4f7b5f7a2081d013d4	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/Skin_EcheH4.png	318291	63eef95505a3913e423d9070a4b0f50c3a98e4f2a13295ad0d41ea090740abbb	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/Skin_cement.png	1045330	969a5aae8c357c8f1d4a40661cd669696d51bc79d56e8ffce0761042daa1df48	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/Skin_forest.png	1218273	44da7e431e28d6dc6f20778aee867b480711edb4580dee00f3cc7881b163d741	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/Skin_glaze.png	787700	c3ca29e07eb2cb0d236458180aa5d0372dee4ec0a04ff35f346e46da330f302a	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/Skin_grass.png	1138418	1e98744ada3a53c4c5c76de917eaf0e28ef1552c40fe02cc76267219fb487641	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/Skin_patina.png	1045581	8ae0f137e2299f035fb901071283445697376b7f758cfcaa58d9330569faba3d	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/Skin_paving.png	1045593	fb2de3de0194ee75d5ff19211dd787c7aa06eb3aeff9d13513cf0c7886fd1319	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/Skin_plaster.png	1045606	baa7b3aa78b1cb7c68f8d7903c4655aca74376267023d75a432a4b52aa8db959	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/Skin_red.png	1164979	f30bd7f92fbacfe7121c46393cdbed02c0ea7ad13c8c3d86a97f72deff2ba000	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/Skin_silver.png	1047400	4f08ee973df6b54f305a9846c2fbdb614c8e966985d4d6f6512bab45c41c293a	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/Skin_straw.png	1146483	a33015333fb1d70ac8f42add96f2dfcf59c5bc01ab1d2aa5ecddfdd0ca7d1bc6	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/Skin_teak.png	1045698	25fbd6706f45a488faf9241a0e79c17a4e66ccade8f6998944860583badcc77e	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/Skin_worn.png	1131384	54e4f5964efc18e250f5b1537388e065139325dbe8ce6af8bc8a0e78a0988b75	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/Skin_zinc.png	1047618	fe8b6d8b9fb92b89940b82333e7dabc01d077fd160634b0818fbe72ec1c42c5e	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/SoilHBase.png	6386916	ca4f92153a32f44acab40c68a77100a284cac009e9e7a51cb2320d44b4ed86ad	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/SoilHMask.png	1994409	6cdcd1c360b48db48cc7c221ddeb77bc2bab97207b71b17c81455b2591eb9422	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/SoilHNorm.png	10070896	e5a28872003733faf492528e60c3ada7d15054e779c4af3dedac18a13d96eb4e	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/SuiteBase.png	2029591	712c9020feb9ee2f3883aaa741333e494c0ce987bfcd89f8be73adb46b28918d	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/SuiteMask.png	746843	18e9caeeb852b56a62e8630d6efe46340a2569b59ee9df696e58dd4b995e598c	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/SuiteNorm.png	1440478	2eef3e1d0235ff5346683c220ce5247c39ff0d1ed2e17d0b1985ea08045c246c	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/T_Rivage.hdr	33824819	edd78fecd77ea50e2e47a0ae5a91ca0b4d3f2a2cc21d60f41be31d288b39c293	程序天空	huangserva	CC BY 4.0
+film/city/tex/TarmacDBase.png	4383342	5197286da64e87cca8d8a51ba152453949cdaff91184745b02e27f8d569e0972	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/TarmacDMask.png	2987644	03cfbad70fdfd6dd0fb655fd6cdb2243d31cb1b126dd6ab0f6248b7f625ecf15	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/TarmacDNorm.png	4905927	6ff67d3a11dbe72b6f4484de90d4eab7d3199e63f3b80a8243181b48ccba504b	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/TarmacEGCBase.png	11235022	e6aab93b716bba7ad852a10648cb2bd49b186ac3420b54ded12b5eb1c0779e9b	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/TarmacEGCLineMask.png	1248431	d1deeac9a57834f648a40c7a3664fc91cb5cb328ff7732f861c45a236d23d744	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/TarmacEGCMask.png	2916991	3dea9ef926515d754775b2b7322fd8e30a4e135aa257627822cb8d465203a9e3	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/TarmacEGCNorm.png	6319052	7d53048dac61f2899dd1cf536b9636a642266f44852314966224832e19344c43	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/TarmacEGHBase.png	11235022	e6aab93b716bba7ad852a10648cb2bd49b186ac3420b54ded12b5eb1c0779e9b	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/TarmacEGHLineMask.png	1365653	fdb26c23252785e6c1622775911ee720b82ec68984e3f446df7933460406ec76	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/TarmacEGHMask.png	2916991	3dea9ef926515d754775b2b7322fd8e30a4e135aa257627822cb8d465203a9e3	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/TarmacEGHNorm.png	6319052	7d53048dac61f2899dd1cf536b9636a642266f44852314966224832e19344c43	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/TarmacEGPBase.png	11235022	e6aab93b716bba7ad852a10648cb2bd49b186ac3420b54ded12b5eb1c0779e9b	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/TarmacEGPLineMask.png	1304604	b59d0067f25abebd55f519ed039dfc9280eeb157d232216d7e5e82dc3257bfe6	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/TarmacEGPMask.png	2916991	3dea9ef926515d754775b2b7322fd8e30a4e135aa257627822cb8d465203a9e3	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/TarmacEGPNorm.png	6319052	7d53048dac61f2899dd1cf536b9636a642266f44852314966224832e19344c43	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/TarmacEGTBase.png	11235022	e6aab93b716bba7ad852a10648cb2bd49b186ac3420b54ded12b5eb1c0779e9b	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/TarmacEGTLineMask.png	1141264	30f8f7c6e255d265064f6387d933ca1a2dfe1f6484c7fb6a8dd0d758981c2f4c	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/TarmacEGTMask.png	2916991	3dea9ef926515d754775b2b7322fd8e30a4e135aa257627822cb8d465203a9e3	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/TarmacEGTNorm.png	6319052	7d53048dac61f2899dd1cf536b9636a642266f44852314966224832e19344c43	路面、建筑、树木与材质图	huangserva / Poly Haven (see SOURCES.md)	CC BY 4.0 + CC0 inputs
+film/city/tex/TuileHBase.png	1288696	1185a17c3fad70af0327849e4b63f0d51c021fb0a975fa8f7b99aa264e4c5a83	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/TuileHMask.png	1039811	f91594acfaf193624e478cc0e424e68bda68196997669d45b4139401c60fd47b	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/TuileHNorm.png	1174062	5941e108ea8a25b9aba15ccdaa9eb63b206a83c55770fdf412dbf4bfbe926419	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/tex/Water.png	1196501	2e67261dd664449688066c6410ed223baf08614a7e8863042aaa79aa10e559e4	程序表面、图案与遮罩	huangserva	CC BY 4.0
+film/city/track.py	4386	e6077a471b838b06b6032c6ad5d53278e699e89cb50714adecd91442a5f82a56	路网、地形、城市与 FBX	huangserva	MIT
+film/city/trees/GrowthB.png	1422373	9d8517b36783ab81e6ec1a8dffc976616a77d267480dad6deddc8377c8c0a378	程序树皮与叶脉	huangserva	CC BY 4.0
+film/city/trees/PlaneMottle.jpg	29297285	f67762ff34c4043e4d4cd26eb7660bce445f5b8c51db98044cbabafb70d69508	树皮与叶脉	Poly Haven	CC0 1.0
+film/city/trees/Rind.jpg	3471181	68b2a75c71674dce0a1139aa0602df7b7e6d26cc0b3286f6e1e6bf33965cfd17	树皮与叶脉	Poly Haven	CC0 1.0
+film/city/trees/Vein.png	543421	7d835c24db47cb4805c41997bc77f6d0ac95249ff7c438b7fe6bbde29a50aa27	程序树皮与叶脉	huangserva	CC BY 4.0
+film/city/trees/bark_platanus_Displacement_2k.jpg	483869	fdadbf8c51cc8660fa585b525a135113f7155b31810940877ef7bf28c10c001a	树皮与叶脉	Poly Haven	CC0 1.0
+film/city/trees/japanese_sycamore_Displacement_4k.jpg	4347225	487b9125f72ab05cd29dcd4f3cdf140ec7f59518a1986c2718ad25a179d1ed0c	树皮与叶脉	Poly Haven	CC0 1.0
+film/city/tunnel.py	4222	eac149270923579bca17cd81400eecb5d6fc866f06dd8626129a02387a8e7fcb	路网、地形、城市与 FBX	huangserva	MIT
+film/city/worldB.py	2661	b073c526e7a112bdfdbaaf8f02e90b0f8e9b0a612e78bf0c9ec61eb43ec71167	路网、地形、城市与 FBX	huangserva	MIT
+film/city/yachts.py	6203	500db1bf27ef6800971ea30d2e6d30216a341a6b4d58a73df8a286231c37acb7	路网、地形、城市与 FBX	huangserva	MIT
+film/images/F05.png	4388085	6c902a9f6e7f9f082498e6d367ebd6e7a2527c5f68cf5a59dd1cfa99b7c64b67	赛车大图或片名	huangserva	CC BY 4.0
+film/images/R01.png	4420162	bc16d439e8109364e8660755aa8b9bfb8a0e0c1bc8df94cd91e16b70d1615603	赛车大图或片名	huangserva	CC BY 4.0
+film/images/hairpin.png	2720078	37ed554e84ffc559186bf42a4de8dba9659933d1a5a08b5e2fb9e94aba89718e	场景样帧	huangserva + OpenStreetMap contributors + DEM	CC BY 4.0 + OSM and DEM notices
+film/images/harbour.png	2457080	caaa00f5fb3c8df2a498e4c182ddd2fdca43299f1c5ff0471a02df8d6787c5f0	场景样帧	huangserva + OpenStreetMap contributors + DEM	CC BY 4.0 + OSM and DEM notices
+film/images/square.png	2583479	ba465d742ef004230e7d14b5393830c96c41effa5642c60a1e0fce63d8fc2e17	场景样帧	huangserva + OpenStreetMap contributors + DEM	CC BY 4.0 + OSM and DEM notices
+film/images/tunnel.png	1925149	c6863ab812bdf0e70b8700cba4180099642842e6dfb90a6469760015cd52fc38	场景样帧	huangserva + OpenStreetMap contributors + DEM	CC BY 4.0 + OSM and DEM notices
+film/motion/drivePad.py	5945	35a8f20ce8f1619e7afcc6790e076a074fb460bf440a68f9738d81bce84df48d	车辆攻防与摄影机求解	huangserva	MIT
+film/motion/edits.json	312247	5c553af42520b4c6b70ee708ba9da84c5fb19c5b4c9eed228ad8d64ca46a713e	剪辑、摄影机、车辆或修正量	huangserva	CC BY 4.0 + ODbL on geographic records
+film/motion/extraCar.py	7571	7a33095598b79bf1865ffeb84aa9cd5e9182f84d7a42fc65daf7bcc15272cc8c	车辆攻防与摄影机求解	huangserva	MIT
+film/motion/shared.py	349	3a2bb0a62bb9d32c97f5ea37d4f10b75d039a03f80151af25467476f3c29753e	车辆攻防与摄影机求解	huangserva	MIT
+film/motion/solve.py	22789	a4b11756c6b4d02a22d7de25a58fa1d14d26b103e1fe47f42ecae1aa5e143c7b	车辆攻防与摄影机求解	huangserva	MIT
+film/motion/sprintCar.py	7863	a7cd0077805122ede339f80c81c24f046fd8a3b708091776a732f4fb27c1f317	车辆攻防与摄影机求解	huangserva	MIT
+film/odbl/District0.npz	1804681	7ba58f25908f4568c3778eba74c47cfcba3f5cba324d2a79dfb8342e756631a6	路网、城区、接地与沿线灯位	OpenStreetMap contributors + huangserva	ODbL 1.0 + DEM where applicable
+film/odbl/District1.npz	1795917	4900c188dd9c106732843bb6acfed36906645b7657693545984f96fd0bf3e0c6	路网、城区、接地与沿线灯位	OpenStreetMap contributors + huangserva	ODbL 1.0 + DEM where applicable
+film/odbl/District2.npz	309056	3a43f15a2f9bc1a0c994159bad673c0c1a1b96724ba4e2f2ae872f450c137585	路网、城区、接地与沿线灯位	OpenStreetMap contributors + huangserva	ODbL 1.0 + DEM where applicable
+film/odbl/LICENSE.md	1535	ff0c4e8fb507a6d147a738d862df5e1ae7852745e217616378254a8c3972b0a6	许可文本	各原权利人	Original terms
+film/odbl/RoadEGCLOD.npz	1863682	b0bc7491868f40e41f5efea58202e42d9a2eecefb133f013a91f10859cbcb993	路网、城区、接地与沿线灯位	OpenStreetMap contributors + huangserva	ODbL 1.0 + DEM where applicable
+film/odbl/RoadEGHLOD.npz	2179162	72c48f5dc8c601da52e9aa40d239f0c7878b9abbd0b0d6e4e7f2addfc0e5fe76	路网、城区、接地与沿线灯位	OpenStreetMap contributors + huangserva	ODbL 1.0 + DEM where applicable
+film/odbl/RoadEGPLOD.npz	1534666	8713e026dba6d4092248c225d016620d0b2c45ba70326cb3ebc3cb6edb74d0b6	路网、城区、接地与沿线灯位	OpenStreetMap contributors + huangserva	ODbL 1.0 + DEM where applicable
+film/odbl/RoadEGTLOD.npz	1099042	a496554b6b41bdef619eded175a1bbec3a3a1573d615f7a916f9004a3be772db	路网、城区、接地与沿线灯位	OpenStreetMap contributors + huangserva	ODbL 1.0 + DEM where applicable
+film/odbl/TerraB.npz	2605808	7ca0e8701a3c6f541a7d7d7eade822f36ebd41d64d1f8f75b365093bcae5b1be	路网、城区、接地与沿线灯位	OpenStreetMap contributors + huangserva	ODbL 1.0 + DEM where applicable
+film/odbl/lightroad.json	684253	a75b257225fb42517f2b9680b4ae5fd1a54f1e42e8394df6edeea75424a5fb6d	路网、城区、接地与沿线灯位	OpenStreetMap contributors + huangserva	ODbL 1.0 + DEM where applicable
+film/odbl/mc.osm.pbf	732659	62d213d0e0c6908e7e2541bf3746ec9ed00f9db966ef4a379cde82f17fa0529f	路网、城区、接地与沿线灯位	OpenStreetMap contributors + huangserva	ODbL 1.0 + DEM where applicable
+film/post/finish.py	10126	68e59bb820a6d89261782d5d774be4ecd4f0e6e16ed9f60e8418cde88f78f04c	片名、调色与封装	huangserva	MIT
+film/post/title.png	76331	d78b7f2aba7b5edfe04ae2f5a381f78b9c0d2bd2a619b02881a060a1be7a64b0	赛车大图或片名	huangserva	CC BY 4.0
+film/post/title.py	883	030425c3783ebd2bf5a5346de6fac8a849271bb0c9737946b8cf1e60e38731e3	片名、调色与封装	huangserva	MIT
+film/rebuild.sh	472	03e9429ec05a987e86fc850047a66e730c1fc1b3c138b414b08cca3aeb9ab1f1	构建与校验	huangserva	MIT
+film/requirements.txt	310	a303358b520268b929dad242a7735015bb611ecb81b5d6b355521686180c4508	依赖清单	huangserva	MIT
+film/shots/GPCD01L.json	848191	e749a26409a5b9894cf588cefe5cde1b68e1e31c014968f94e1bd8962e8b90b9	剪辑、摄影机、车辆或修正量	huangserva	CC BY 4.0 + ODbL on geographic records
+film/shots/GPCD02P.json	847381	101ad799a2008f2ca32f3cd1cab7203528f6226e82a9bef7580310684bdbe646	剪辑、摄影机、车辆或修正量	huangserva	CC BY 4.0 + ODbL on geographic records
+film/shots/GPCD03Z.json	514957	ba03f0fd02a87d0a4190000c666bf17ad8955183aa9d90b0d939a7cf5db09eaa	剪辑、摄影机、车辆或修正量	huangserva	CC BY 4.0 + ODbL on geographic records
+film/shots/GPCD04R.json	958763	e5bc562bd10957108e3d6baffd1aa46cf693a4d59a35ea806247bddc10cbb19b	剪辑、摄影机、车辆或修正量	huangserva	CC BY 4.0 + ODbL on geographic records
+film/shots/GPHD05P.json	841504	02bcff7310b82af233e6cb609b25dd492cc956d67a221d05e68e5f044cb4c9e4	剪辑、摄影机、车辆或修正量	huangserva	CC BY 4.0 + ODbL on geographic records
+film/shots/GPHD06P.json	625250	ec418f7ab447531d702d1fce53cda2c334fa00dcdaf8d729276593cfb88fcc44	剪辑、摄影机、车辆或修正量	huangserva	CC BY 4.0 + ODbL on geographic records
+film/shots/GPHD07R.json	628232	fe0de096690e21f1292069a698480c4cb0b94912e3296a880139dd3a7b65df86	剪辑、摄影机、车辆或修正量	huangserva	CC BY 4.0 + ODbL on geographic records
+film/shots/GPPD11JF.json	634663	5e2f22e01e94784f8b8a59fa666868357d94c6d19c30fdd8cf674e3a9096340b	剪辑、摄影机、车辆或修正量	huangserva	CC BY 4.0 + ODbL on geographic records
+film/shots/GPPD12U.json	744033	2bcf0b35740b7383c3010eae3c35050844aa628427dd5f84b3e73f8075ade624	剪辑、摄影机、车辆或修正量	huangserva	CC BY 4.0 + ODbL on geographic records
+film/shots/GPPD13V.json	1182259	6a9ca8e4a026645ae3bf175ad9133e9c003a3a199a54299e5256a702452fa7cd	剪辑、摄影机、车辆或修正量	huangserva	CC BY 4.0 + ODbL on geographic records
+film/shots/GPTD08W.json	955885	11e76e295fecbdab34a97b79f0ba3454975f321bf00ac29efcccb19120b25de5	剪辑、摄影机、车辆或修正量	huangserva	CC BY 4.0 + ODbL on geographic records
+film/shots/GPTD09W.json	742298	048400307b2afce3d0c8820dcbfb594bed5d20f827e0f977afaf1067cf7be56d	剪辑、摄影机、车辆或修正量	huangserva	CC BY 4.0 + ODbL on geographic records
+film/shots/GPTD10W.json	846626	ce5d155a165758ecc394f2afebe2052610eba49643c0740e8dbbf0981da72c35	剪辑、摄影机、车辆或修正量	huangserva	CC BY 4.0 + ODbL on geographic records
+film/shots/edit.json	540840	2103b409267c6d53877bda2787a4e7fda0293da233071dc677a31ce5fdfdd033	剪辑、摄影机、车辆或修正量	huangserva	CC BY 4.0 + ODbL on geographic records
+film/terrain/dem.tif	12574196	234bb778988bde3a554a45184b8328e67accd8187d2b8745a4c456d41edd6466	高程原片 N43 E007	DLR / Airbus / EU / ESA	COP-DEM GLO-30
+film/ue/DefaultEngine.ini	1669	b2edaf714dba39c474670b857192506c5d5f7abc42c7844f4b743ff4e19f1248	引擎建场、着色与渲染队列	huangserva	MIT
+film/ue/Monaco.uproject	1027	b3bf5c59b3d8b94eeb813b8031db95752300b5590c37fdddd52a1258254f057b	引擎建场、着色与渲染队列	huangserva	MIT
+film/ue/build.py	11757	741bb7d19b21a6e31177e7ff27b52c96d09a11a14575286909a61a73b9704327	引擎建场、着色与渲染队列	huangserva	MIT
+film/ue/cars.py	8097	8aecde04f3c294d6008facadc8e42cde1095c5e4d57a052660fe02a6d3375824	引擎建场、着色与渲染队列	huangserva	MIT
+film/ue/environment.py	10162	64557a6960da0d3f73427c0091d0c52be4106d21d71bf8d4f141487057a111d9	引擎建场、着色与渲染队列	huangserva	MIT
+film/ue/keys.py	1702	fb3f3a9d7a470ba506e0d5c1d50235a4ad6857baa4337ea5127f8590efb67a69	引擎建场、着色与渲染队列	huangserva	MIT
+film/ue/mirrorV.py	1743	c15c62e86de9964c45deb5ba986e4c42cd8327fa5ff2ba478d25e7164b9ceaf6	引擎建场、着色与渲染队列	huangserva	MIT
+film/ue/run.sh	1962	e6bd69b4e5854389bf18e5776e6f9676fc1948ab982726130ec0e04381857163	引擎建场、着色与渲染队列	huangserva	MIT
+film/ue/sequence.sh	462	324834f3a8d528af078bfd562b379335a8720e2dcf13b8648263abcc4195f464	引擎建场、着色与渲染队列	huangserva	MIT
+film/ue/setup.py	268	1f1ad3535418cd3b0e4992f6c2dec3c2c00f2b8e81c82d30e37fda2e8370aff5	引擎建场、着色与渲染队列	huangserva	MIT
+film/ue/wind.py	2119	8486c72d2533a1afc639cb290b995cfffa413118f5e60067fb52c83e43f2a7b0	引擎建场、着色与渲染队列	huangserva	MIT
+film/verify.py	1234	f254e2d8b85870e5762c83ecbfe9b961c639e00dfaf1496c2fcd9189223e006f	构建与校验	huangserva	MIT

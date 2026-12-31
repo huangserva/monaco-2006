@@ -1,0 +1,11 @@
+# Tested city workflow: Python 3.12.3, numpy 2.5.5, scipy 1.18.1, pillow 13.0.0, mapbox-earcut 2.1.0, osmium 4.4.0, shapely 2.2.0, pyproj 3.8.0, rasterio 1.5.2
+numpy>=2.0,<3
+scipy>=1.14
+pillow>=11
+mapbox-earcut>=2.0
+osmium>=4
+shapely>=2.0
+pyproj>=3.6
+rasterio>=1.4
+opencv-python-headless>=4.11
+soundfile>=0.13
